@@ -42,7 +42,7 @@ claude mcp add --transport http tivrin-public https://tivrin.com/mcp/public
 
 ## Live Board Overview
 
-- **Last synced:** `Fri, 04 Dec 2026 06:49:04 UTC`
+- **Last synced:** `Fri, 04 Dec 2026 06:52:33 UTC`
 - **Live verified roles in this board:** **258** across **178** employers
 - **Machine-readable exports:** [`data/jobs.json`](data/jobs.json) · [`data/jobs.csv`](data/jobs.csv)
 - **More Tivrin Open-Source Boards:** [Gulf, UAE & Saudi Jobs 2026](https://github.com/tivrin/gulf-uae-dubai-jobs-2026) · [Global Remote & UAE/GCC Jobs 2026](https://github.com/tivrin/global-remote-jobs-2026) · [Global Salary Benchmarks 2026](https://github.com/tivrin/global-salary-benchmarks-2026) · [Tivrin MCP Server](https://github.com/tivrin/tivrin-mcp-server)
