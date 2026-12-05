@@ -12,7 +12,7 @@
 
 **Apply to any job in 1 click. Never fill out a career portal again.**
 
-Daily auto-updated board of **258 live, verified Global, Remote, UAE/GCC, and India Finance, Investment Banking, FP&A, Audit, Accounting, and Management Consulting roles** across **178 employers**, synced directly from official company career portals via [**Tivrin**](https://tivrin.com) (**600,000+ open opportunities across 33,000+ employers**).
+Daily auto-updated board of **256 live, verified Global, Remote, UAE/GCC, and India Finance, Investment Banking, FP&A, Audit, Accounting, and Management Consulting roles** across **165 employers**, synced directly from official company career portals via [**Tivrin**](https://tivrin.com) (**600,000+ open opportunities across 33,000+ employers**).
 
 <p>
   <a href="https://chromewebstore.google.com/detail/ai-job-copilot-by-tivrin/lgbahmiopiikenffpkiddgokmfojeljo"><img src="https://img.shields.io/badge/Chrome_Extension-1--Click_Apply-111111?style=for-the-badge&logo=googlechrome&logoColor=FACC15" alt="Install Tivrin Chrome Extension" /></a>
@@ -23,7 +23,7 @@ Daily auto-updated board of **258 live, verified Global, Remote, UAE/GCC, and In
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/Verified_Openings-258-16a34a?style=flat-square" alt="Verified Openings" />
+  <img src="https://img.shields.io/badge/Verified_Openings-256-16a34a?style=flat-square" alt="Verified Openings" />
   <img src="https://img.shields.io/badge/Updates-Daily_at_06:30_UTC-2563eb?style=flat-square" alt="Daily Auto Update" />
   <img src="https://img.shields.io/badge/Formats-Markdown_%7C_JSON_%7C_CSV-111111?style=flat-square" alt="Open Data Formats" />
 </p>
@@ -42,8 +42,8 @@ claude mcp add --transport http tivrin-public https://tivrin.com/mcp/public
 
 ## Live Board Overview
 
-- **Last synced:** `Fri, 04 Dec 2026 06:52:33 UTC`
-- **Live verified roles in this board:** **258** across **178** employers
+- **Last synced:** `Sat, 05 Dec 2026 15:52:34 UTC`
+- **Live verified roles in this board:** **256** across **165** employers
 - **Machine-readable exports:** [`data/jobs.json`](data/jobs.json) · [`data/jobs.csv`](data/jobs.csv)
 - **More Tivrin Open-Source Boards:** [Gulf, UAE & Saudi Jobs 2026](https://github.com/tivrin/gulf-uae-dubai-jobs-2026) · [Global Remote & UAE/GCC Jobs 2026](https://github.com/tivrin/global-remote-jobs-2026) · [Global Salary Benchmarks 2026](https://github.com/tivrin/global-salary-benchmarks-2026) · [Tivrin MCP Server](https://github.com/tivrin/tivrin-mcp-server)
 
@@ -51,7 +51,7 @@ claude mcp add --transport http tivrin-public https://tivrin.com/mcp/public
 | :--- | :---: | :--- |
 | [Global Remote, US, UK & UAE/GCC — Finance & Consulting](#global-remote-us-uk--uaegcc--finance--consulting) | **55** | International corporate finance, treasury, accounting, audit, and strategy consulting openings across global hubs. |
 | [Investment Banking, Corporate Finance, M&A & Valuation](#investment-banking-corporate-finance-ma--valuation) | **55** | Investment banking, M&A, valuation, equity research, credit risk, and treasury roles at leading banks and corporates. |
-| [FP&A, Financial Planning & Business Finance](#fpa-financial-planning--business-finance) | **38** | Financial planning & analysis, commercial finance, finance business partnering, and controllership openings. |
+| [FP&A, Financial Planning & Business Finance](#fpa-financial-planning--business-finance) | **36** | Financial planning & analysis, commercial finance, finance business partnering, and controllership openings. |
 | [Audit, Assurance, Accounting, CA, CPA & ACCA](#audit-assurance-accounting-ca-cpa--acca) | **55** | Internal audit, statutory assurance, financial reporting, IFRS/US GAAP accounting, and chartered accounting roles. |
 | [Management Consulting, Strategy & Advisory](#management-consulting-strategy--advisory) | **55** | Strategy consulting, deal advisory, transformation, and business consulting openings across global firms. |
 
@@ -74,60 +74,60 @@ claude mcp add --transport http tivrin-public https://tivrin.com/mcp/public
 | Company | Role | Location | Pay / Mode | Posted | Apply |
 | :--- | :--- | :--- | :--- | :---: | :---: |
 | **Anthropic** | Treasury, FX Risk Management | New York City, USA | Visa · $300k–$385k/yr | Dec 2 | [Apply →](https://tivrin.com/jobs/treasury-fx-risk-management-anthropic-new-york-city-737361) |
+| **Ehjd** | AVP, Finance - ADGM | Abu Dhabi, UAE | Visa | Dec 4 | [Apply →](https://tivrin.com/jobs/avp-finance-adgm-ehjd-abu-dhabi-770123) |
+| **Ehjd** | AVP, Financial Control | Abu Dhabi, UAE | Visa | Dec 4 | [Apply →](https://tivrin.com/jobs/avp-financial-control-ehjd-abu-dhabi-770122) |
+| **Ehjd** | Director, Portfolio Manager (HQLA) | Abu Dhabi, UAE | Visa | Dec 4 | [Apply →](https://tivrin.com/jobs/director-portfolio-manager-hqla-ehjd-abu-dhabi-770121) |
+| **The Cigna Group** | Actuarial Analyst - Cigna Healthcare | Dubai, UAE | Visa | Dec 4 | [Apply →](https://tivrin.com/jobs/actuarial-analyst-cigna-healthcare-the-cigna-group-dubai-768045) |
+| **IN1 Cigna Health Solutions** | Actuarial Analyst - Cigna Healthcare | Dubai, UAE | Visa | Dec 4 | [Apply →](https://tivrin.com/jobs/actuarial-analyst-cigna-healthcare-in1-cigna-health-solutions-dubai-765905) |
+| **Müller`s Solutions** | Consulting/Engagement Senior Manager | Riyadh, KSA | Visa | Dec 5 | [Apply →](https://tivrin.com/jobs/consulting-engagement-senior-manager-m-ller-s-solutions-riyadh-773058) |
+| **Kellogg Brown & Root Engineering & Construction** | Claim Management Consultant | Saudi Arabia, KSA | Visa | Dec 4 | [Apply →](https://tivrin.com/jobs/claim-management-consultant-kellogg-brown-and-root-engineering-and-construction-saudi-arabia-765059) |
+| **Kellogg Brown & Root Engineering & Construction** | Change Management Consultant | Saudi Arabia, KSA | Visa | Dec 4 | [Apply →](https://tivrin.com/jobs/change-management-consultant-kellogg-brown-and-root-engineering-and-construction-saudi-arabia-765058) |
 | **Aptura** | Financial Reporting & Close AI Research Contributor | Remote, worldwide | Worldwide | Dec 1 | [Apply →](https://tivrin.com/jobs/financial-reporting-and-close-ai-research-contributor-aptura-remote-736071) |
 | **Aptura** | FP&A AI Research Contributor | Remote, worldwide | Worldwide | Dec 1 | [Apply →](https://tivrin.com/jobs/fpanda-ai-research-contributor-aptura-remote-736070) |
+| **Egis Group** | System Assurance Rail Engineer | Abu Dhabi, UAE | Visa | Dec 4 | [Apply →](https://tivrin.com/jobs/system-assurance-rail-engineer-egis-group-abu-dhabi-759669) |
 | **Radisson Hotel Group** | Senior Corporate Credit Manager | Dubai, UAE | Visa | Dec 4 | [Apply →](https://tivrin.com/jobs/senior-corporate-credit-manager-radisson-hotel-group-dubai-749503) |
+| **Rockwellautomation** | Manager Consultant | Abu Dhabi, UAE | Visa | Dec 3 | [Apply →](https://tivrin.com/jobs/manager-consultant-rockwellautomation-abu-dhabi-768876) |
 | **The Greater Change** | Group CFO - Real Estate & Diversified Portfolio | Dubai, UAE | Visa | Dec 2 | [Apply →](https://tivrin.com/jobs/group-cfo-real-estate-and-diversified-portfolio-the-greater-change-dubai-741228) |
 | **AccorCorpo** | Manager, Financial Controlling – MEA and Luxury & Lifestyle Procurement F/M/X | Dubai, UAE | Visa | Dec 2 | [Apply →](https://tivrin.com/jobs/manager-financial-controlling-mea-and-luxury-and-lifestyle-procurement-f-m-x-accorcorpo-dubai-747887) |
+| **Marriott International** | Cluster General Accountant (Accounts Payable Clerk) - Four Points by… | United Arab Emirates, UAE | Visa | Dec 3 | [Apply →](https://tivrin.com/jobs/cluster-general-accountant-accounts-payable-clerk-four-points-by-sheraton-sheikh-zayed-road-marriott-international-united-arab-emirates-753727) |
+| **Accenture** | Energy & Commodity Trading Strategy Senior Manager | United Arab Emirates, UAE | Visa | Dec 2 | [Apply →](https://tivrin.com/jobs/energy-and-commodity-trading-strategy-senior-manager-accenture-united-arab-emirates-763516) |
+| **Linxon India Engineering** | Strategy Expert/Specialist – Development Advisor | Saudi Arabia, KSA | Visa | Dec 2 | [Apply →](https://tivrin.com/jobs/strategy-expert-specialist-development-advisor-linxon-india-engineering-saudi-arabia-767220) |
 | **Mashreq Careers** | Senior Manager, Corporate Credit | United Arab Emirates, UAE | Visa | Dec 2 | [Apply →](https://tivrin.com/jobs/senior-manager-corporate-credit-mashreq-careers-united-arab-emirates-742616) |
 | **Radisson Hotel Group** | Assistant Financial Controller | Dubai, UAE | Visa | Dec 2 | [Apply →](https://tivrin.com/jobs/assistant-financial-controller-radisson-hotel-group-dubai-736726) |
-| **Ehjd** | Specialist, Audit - Information Security & BCM (Emiratized) | Abu Dhabi, UAE | Visa | Dec 1 | [Apply →](https://tivrin.com/jobs/specialist-audit-information-security-and-bcm-emiratized-ehjd-abu-dhabi-741553) |
-| **flydubai** | Stores Controller | Dubai, UAE | Visa | Dec 1 | [Apply →](https://tivrin.com/jobs/stores-controller-flydubai-dubai-740098) |
-| **Publicis Groupe (incl. Publicis Sapient)** | Director Technology - Financial Services | Dubai, UAE | Visa | Dec 1 | [Apply →](https://tivrin.com/jobs/director-technology-financial-services-publicis-groupe-incl-publicis-sapient-dubai-733349) |
-| **Ehjd** | Director, Loan Portfolio Management | Abu Dhabi, UAE | Visa | Dec 1 | [Apply →](https://tivrin.com/jobs/director-loan-portfolio-management-ehjd-abu-dhabi-732254) |
 | **AccorHotel** | Accounts Payable Officer | Dubai, UAE | Visa | Dec 1 | [Apply →](https://tivrin.com/jobs/accounts-payable-officer-accorhotel-dubai-734124) |
-| **ADNOC** | Accountant (Collections - Commercial) | Abu Dhabi, UAE | Visa | Dec 1 | [Apply →](https://tivrin.com/jobs/accountant-collections-commercial-adnoc-abu-dhabi-739692) |
 | **Chalhoub Group** | Fashion Consultant - Max Mara, Dubai Mall | Dubai, UAE | Visa | Dec 1 | [Apply →](https://tivrin.com/jobs/fashion-consultant-max-mara-dubai-mall-chalhoub-group-dubai-735762) |
+| **Linxon India Engineering** | Program Director - Financial Systems | Saudi Arabia, KSA | Visa | Dec 1 | [Apply →](https://tivrin.com/jobs/program-director-financial-systems-linxon-india-engineering-saudi-arabia-767226) |
+| **Mastek** | Sr. Consultant II | Saudi Arabia, KSA | Visa | Dec 2 | [Apply →](https://tivrin.com/jobs/sr-consultant-ii-mastek-saudi-arabia-753902) |
 | **Chalhoub Group** | Fashion Consultant - Carolina Hererra - Riyadh | Riyadh, KSA | Visa | Dec 1 | [Apply →](https://tivrin.com/jobs/fashion-consultant-carolina-hererra-riyadh-chalhoub-group-riyadh-735761) |
-| **Hilton** | Night Auditor | Dubai, UAE | Visa | Nov 30 | [Apply →](https://tivrin.com/jobs/night-auditor-hilton-dubai-733455) |
-| **Four Seasons Hotels** | Accounting Generalist | Abu Dhabi, UAE | Visa | Nov 30 | [Apply →](https://tivrin.com/jobs/accounting-generalist-four-seasons-hotels-abu-dhabi-732424) |
-| **Lucidya** | Associate Director - FP&A & Investor Reporting | Remote, KSA | Remote · Visa | Nov 26 | [Apply →](https://tivrin.com/jobs/associate-director-fpanda-and-investor-reporting-lucidya-riyadh-707769) |
+| **ADNOC** | Accountant (Collections - Commercial) | Abu Dhabi, UAE | Visa | Dec 1 | [Apply →](https://tivrin.com/jobs/accountant-collections-commercial-adnoc-abu-dhabi-739692) |
+| **Hitachi** | Energy Consulting Senior Professional | Abu Dhabi, UAE | Visa | Dec 1 | [Apply →](https://tivrin.com/jobs/energy-consulting-senior-professional-hitachi-abu-dhabi-760297) |
+| **Linxon India Engineering** | Sustainability Consultant | Abu Dhabi, UAE | Visa | Nov 30 | [Apply →](https://tivrin.com/jobs/sustainability-consultant-linxon-india-engineering-abu-dhabi-767166) |
+| **Marsh McLennan** | Senior Analyst - Claims Advisory | Al Khobar, KSA | Visa | Dec 1 | [Apply →](https://tivrin.com/jobs/senior-analyst-claims-advisory-marsh-mclennan-al-khobar-760979) |
+| **ENBD Recruitment Team** | Credit Underwriting Manager - UAE National | United Arab Emirates, UAE | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/credit-underwriting-manager-uae-national-enbd-recruitment-team-united-arab-emirates-759296) |
+| **ENBD Recruitment Team** | Director - Private Banking | United Arab Emirates, UAE | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/director-private-banking-enbd-recruitment-team-united-arab-emirates-759295) |
 | **Aptura** | Audit & Internal Controls AI Research Contributor | Remote, worldwide | Worldwide | Nov 28 | [Apply →](https://tivrin.com/jobs/audit-and-internal-controls-ai-research-contributor-aptura-remote-718667) |
+| **Four Seasons Hotels** | Accounting Generalist | Abu Dhabi, UAE | Visa | Nov 30 | [Apply →](https://tivrin.com/jobs/accounting-generalist-four-seasons-hotels-abu-dhabi-732424) |
 | **Marriott International** | Accounting Manager - Marriott Al Forsan | Abu Dhabi, UAE | Visa | Nov 30 | [Apply →](https://tivrin.com/jobs/accounting-manager-marriott-al-forsan-marriott-international-abu-dhabi-730033) |
 | **AccorHotel** | Financial Controller | Jeddah, KSA | Visa | Nov 30 | [Apply →](https://tivrin.com/jobs/financial-controller-accorhotel-jeddah-725721) |
-| **Marriott International** | Multi-Property Accounts Receivable Clerk | Dubai, UAE | Visa | Nov 28 | [Apply →](https://tivrin.com/jobs/multi-property-accounts-receivable-clerk-marriott-international-dubai-722730) |
-| **Chalhoub Group** | Fashion Consultant - Tory Burch, Dubai Mall | Dubai, UAE | Visa | Nov 28 | [Apply →](https://tivrin.com/jobs/fashion-consultant-tory-burch-dubai-mall-chalhoub-group-dubai-703054) |
+| **Jones Lang LaSalle Building Operations** | Head of Consulting, KSA | Riyadh, KSA | Visa | Nov 30 | [Apply →](https://tivrin.com/jobs/head-of-consulting-ksa-jones-lang-lasalle-building-operations-riyadh-759088) |
+| **Marriott International** | Assistant Director of Finance 'Saudi National Only' | Saudi Arabia, KSA | Direct portal | Dec 3 | [Apply →](https://tivrin.com/jobs/assistant-director-of-finance-saudi-national-only-marriott-international-saudi-arabia-753734) |
+| **Lucidya** | Associate Director - FP&A & Investor Reporting | Remote, KSA | Remote · Visa | Nov 26 | [Apply →](https://tivrin.com/jobs/associate-director-fpanda-and-investor-reporting-lucidya-riyadh-707769) |
 | **IHG Career** | Finance and Business Support Manager | Riyadh, KSA | Visa | Nov 29 | [Apply →](https://tivrin.com/jobs/finance-and-business-support-manager-ihg-career-saudi-arabia-725822) |
-| **Hatch** | Risk Lead | Jubail, KSA | Visa | Nov 29 | [Apply →](https://tivrin.com/jobs/risk-lead-hatch-jubail-725756) |
+| **Chalhoub Group** | Fashion Consultant - Tory Burch, Dubai Mall | Dubai, UAE | Visa | Nov 28 | [Apply →](https://tivrin.com/jobs/fashion-consultant-tory-burch-dubai-mall-chalhoub-group-dubai-703054) |
 | **Alstom** | Senior Finance Project Manager - AlUla Tramway Project | Saudi Arabia, KSA | Visa | Nov 28 | [Apply →](https://tivrin.com/jobs/senior-finance-project-manager-alula-tramway-project-alstom-saudi-arabia-709559) |
 | **Supabase** | Head of M&A | Remote, worldwide | Worldwide | Nov 25 | [Apply →](https://tivrin.com/jobs/head-of-manda-supabase-remote-702509) |
+| **Anthesis Group** | Environmental Planning - Consultant | United Arab Emirates, UAE | Visa | Nov 27 | [Apply →](https://tivrin.com/jobs/environmental-planning-consultant-anthesis-group-united-arab-emirates-756678) |
+| **Mediclinic Middle East** | Consultant Critical Care Medicine | United Arab Emirates, UAE | Visa | Nov 27 | [Apply →](https://tivrin.com/jobs/consultant-critical-care-medicine-mediclinic-middle-east-united-arab-emirates-754456) |
+| **Mediclinic Middle East** | Consultant Neonatologist | United Arab Emirates, UAE | Visa | Nov 27 | [Apply →](https://tivrin.com/jobs/consultant-neonatologist-mediclinic-middle-east-united-arab-emirates-754455) |
 | **NMC Healthcare** | Consultant - Hemato Oncology | Abu Dhabi, UAE | Visa | Nov 27 | [Apply →](https://tivrin.com/jobs/consultant-hemato-oncology-nmc-healthcare-abu-dhabi-703488) |
-| **ENBD Recruitment Team** | Senior Relationship Manager - Corporate Banking (UAE National Only) | United Arab Emirates, UAE | Direct portal | Nov 30 | [Apply →](https://tivrin.com/jobs/senior-relationship-manager-corporate-banking-uae-national-only-enbd-recruitment-team-united-arab-emirates-734511) |
-| **MSD** | Executive Director, Regional Medical Strategy Leader (Intercontinential… | Zurich, UAE | Visa | Nov 27 | [Apply →](https://tivrin.com/jobs/executive-director-regional-medical-strategy-leader-intercontinential-region-ap-eemea-msd-zurich-718629) |
-| **Eram Talent** | Accounts Receivable & Legal Collections Specialist | Al Khobar, KSA | Visa | Nov 26 | [Apply →](https://tivrin.com/jobs/accounts-receivable-and-legal-collections-specialist-eram-talent-al-khobar-708276) |
+| **Jones Lang LaSalle Building Operations** | Senior Manager – Financial and Property Management Consultancy Services | Riyadh, KSA | Visa | Nov 27 | [Apply →](https://tivrin.com/jobs/senior-manager-financial-and-property-management-consultancy-services-jones-lang-lasalle-building-operations-riyadh-759091) |
+| **EY** | MENA Finance Treasury Lead - Associate Director / Senior Manager (Based… | Riyadh, KSA | Visa | Nov 27 | [Apply →](https://tivrin.com/jobs/mena-finance-treasury-lead-associate-director-senior-manager-based-anywhere-in-mena-ey-riyadh-758673) |
 | **BCG** | Inverto- Consultant | Riyadh, KSA | Visa | Nov 26 | [Apply →](https://tivrin.com/jobs/inverto-consultant-bcg-riyadh-722816) |
-| **Mott MacDonald** | Senior Manager Strategy & Transformation | Riyadh, KSA | Visa | Nov 26 | [Apply →](https://tivrin.com/jobs/senior-manager-strategy-and-transformation-mott-macdonald-riyadh-746289) |
+| **Eram Talent** | Accounts Receivable & Legal Collections Specialist | Al Khobar, KSA | Visa | Nov 26 | [Apply →](https://tivrin.com/jobs/accounts-receivable-and-legal-collections-specialist-eram-talent-al-khobar-708276) |
+| **MUFG Global Service** | Risk Analyst 6 Month FTC | Saudi Arabia, KSA | Visa | Nov 25 | [Apply →](https://tivrin.com/jobs/risk-analyst-6-month-ftc-mufg-global-service-saudi-arabia-767756) |
 | **BCG** | Senior Analyst - BCG Vantage, M&A and Financial Modelling | Riyadh, KSA | Visa | Nov 25 | [Apply →](https://tivrin.com/jobs/senior-analyst-bcg-vantage-manda-and-financial-modelling-bcg-riyadh-722817) |
-| **Bechtel** | Risk Lead | Riyadh, KSA | Visa | Nov 25 | [Apply →](https://tivrin.com/jobs/risk-lead-bechtel-riyadh-709663) |
-| **Decentralized Masters** | Group Chief Financial Officer | Remote, UAE | Remote · Visa | Nov 21 | [Apply →](https://tivrin.com/jobs/group-chief-financial-officer-decentralized-masters-dubai-704850) |
 | **AccorHotel** | Accounts Payable Clerk | Dubai, UAE | Visa | Nov 24 | [Apply →](https://tivrin.com/jobs/accounts-payable-clerk-accorhotel-dubai-712937) |
 | **Siemens Energy (incl. Siemens Gamesa)** | Chief Accountant - UAE | United Arab Emirates, UAE | Visa | Nov 24 | [Apply →](https://tivrin.com/jobs/chief-accountant-uae-siemens-energy-incl-siemens-gamesa-united-arab-emirates-734791) |
-| **Axios International** | Chief Accountant | Dubai, UAE | Visa | Nov 24 | [Apply →](https://tivrin.com/jobs/chief-accountant-axios-international-dubai-733553) |
-| **Radisson Hotel Group** | Accounts Payable | Ajman, UAE | Visa | Nov 24 | [Apply →](https://tivrin.com/jobs/accounts-payable-radisson-hotel-group-ajman-719064) |
-| **Emerson** | Finance Director - Western Region | Dhahran, KSA | Visa | Nov 24 | [Apply →](https://tivrin.com/jobs/finance-director-western-region-emerson-dhahran-711340) |
-| **Siemens Energy (incl. Siemens Gamesa)** | TREASURY & CORPORATE FINANCE LEAD FOR KSA | Saudi Arabia, KSA | Visa | Nov 24 | [Apply →](https://tivrin.com/jobs/treasury-and-corporate-finance-lead-for-ksa-siemens-energy-incl-siemens-gamesa-saudi-arabia-734813) |
-| **Jobs for Humanity** | Finance & accounts receivable collections | Riyadh, KSA | Visa | Nov 24 | [Apply →](https://tivrin.com/jobs/finance-and-accounts-receivable-collections-jobs-for-humanity-riyadh-732689) |
-| **Allianz** | Accounts Receivable Specialist | Dubai, UAE | Visa | Nov 23 | [Apply →](https://tivrin.com/jobs/accounts-receivable-specialist-allianz-dubai-740198) |
-| **Wipro** | TOSCA Automation Consultant | Riyadh, KSA | Visa | Nov 24 | [Apply →](https://tivrin.com/jobs/tosca-automation-consultant-wipro-riyadh-731071) |
-| **HCLTech** | Lead Consultant(Product/Domain) | Saudi Arabia, KSA | Visa | Nov 23 | [Apply →](https://tivrin.com/jobs/lead-consultant-product-domain-hcltech-saudi-arabia-728004) |
-| **Marriott International** | Assistant Director of Finance 'Saudi National Only' | Saudi Arabia, KSA | Direct portal | Nov 26 | [Apply →](https://tivrin.com/jobs/assistant-director-of-finance-saudi-national-only-marriott-international-saudi-arabia-705602) |
-| **EY** | Tax - ITTS - Transfer Pricing - Senior - Dubai | Dubai, UAE | Visa | Nov 22 | [Apply →](https://tivrin.com/jobs/tax-itts-transfer-pricing-senior-dubai-ey-dubai-723261) |
-| **EY** | Tax - ITTS - Transfer Pricing - Senior Manager - Dubai | Dubai, UAE | Visa | Nov 22 | [Apply →](https://tivrin.com/jobs/tax-itts-transfer-pricing-senior-manager-dubai-ey-dubai-723260) |
-| **EY** | Indirect Tax -Assistant Manager - UAE | Dubai, UAE | Visa | Nov 22 | [Apply →](https://tivrin.com/jobs/indirect-tax-assistant-manager-uae-ey-dubai-723252) |
-| **IC** | Senior Accountant | Dubai, UAE | Visa | Nov 22 | [Apply →](https://tivrin.com/jobs/senior-accountant-ic-dubai-722675) |
-| **Esri** | Controller - Regional Headquarters | Riyadh, KSA | Direct portal | Nov 25 | [Apply →](https://tivrin.com/jobs/controller-regional-headquarters-esri-riyadh-721853) |
-| **Anthropic** | IT Systems Engineer, M&A | Remote, USA | Remote · Visa · $325k–$360k/yr | Oct 13 | [Apply →](https://tivrin.com/jobs/it-systems-engineer-manda-anthropic-boston-720900) |
-| **Anthropic** | Engineering Manager, Finance Engineering | San Francisco, Seattle, USA | Visa · $320k–$405k/yr | Oct 22 | [Apply →](https://tivrin.com/jobs/engineering-manager-finance-engineering-anthropic-san-francisco-720838) |
 
 <p align="right"><a href="#global-finance-audit-fpa-ca--consulting-jobs-2026">↑ Back to top</a></p>
 
@@ -140,60 +140,60 @@ claude mcp add --transport http tivrin-public https://tivrin.com/mcp/public
 | Company | Role | Location | Pay / Mode | Posted | Apply |
 | :--- | :--- | :--- | :--- | :---: | :---: |
 | **Infollion Research Services** | Service Delivery Manager- Private Equity | Gurugram | ₹10 L–₹15 L a year | Dec 2 | [Apply →](https://tivrin.com/jobs/service-delivery-manager-private-equity-infollion-research-services-gurugram-739957) |
-| **Sofar Ocean** | Controller | Remote | Remote | Dec 4 | [Apply →](https://tivrin.com/jobs/controller-sofar-ocean-bay-749542) |
-| **TMS** | Actuarial Forecasting Lead \| Remote India \| Immediate Hiring | Remote | Remote | Dec 2 | [Apply →](https://tivrin.com/jobs/actuarial-forecasting-lead-remote-india-immediate-hiring-tms-bengaluru-739093) |
+| **JPMorgan Chase** | External Reporting Controller - Analyst | Bengaluru | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/external-reporting-controller-analyst-jpmorgan-chase-bengaluru-769916) |
+| **IDFC FIRST Bank** | Credit Manager-KCC | Bengaluru | Direct portal | Dec 5 | [Apply →](https://tivrin.com/jobs/credit-manager-kcc-idfc-first-bank-bengaluru-772889) |
+| **IDFC FIRST Bank** | Credit Manager - Agri | Lakhimpur | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/credit-manager-agri-idfc-first-bank-lakhimpur-769068) |
+| **Apollo Hospitals** | Executive - Finance | Chennai | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/executive-finance-apollo-hospitals-chennai-768941) |
+| **Apollo Hospitals** | Assistant Manager - Finance | Chennai | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/assistant-manager-finance-apollo-hospitals-chennai-768940) |
+| **Ascensus Global Services** | Associate Financial Analyst, Daily Valuation - India | Hyderabad | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/associate-financial-analyst-daily-valuation-india-ascensus-global-services-hyderabad-768171) |
+| **KPMG Global Services** | Consultant : M&A Tech | Bengaluru | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/consultant-manda-tech-kpmg-global-services-bengaluru-765512) |
+| **KPMG Global Services** | Director - Tangible Asset Valuation | Gurugram | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/director-tangible-asset-valuation-kpmg-global-services-gurugram-765511) |
+| **Kotak Mahindra Bank** | Personal Banker-Outbound_Branch Banking-Relationship Management_Mumbai | Mumbai | Direct portal | Dec 5 | [Apply →](https://tivrin.com/jobs/personal-banker-outbound-branch-banking-relationship-management-mumbai-kotak-mahindra-bank-mumbai-771067) |
+| **Kotak Mahindra Bank** | Elite Banker-Household-Outbound_Branch Banking-Relationship Management_Rohtak | Rohtak | Direct portal | Dec 5 | [Apply →](https://tivrin.com/jobs/elite-banker-household-outbound-branch-banking-relationship-management-rohtak-kotak-mahindra-bank-rohtak-771053) |
+| **Kotak Mahindra Bank** | Relationship Officer-811_Digital Banking Kotak 811-Sales_Ahmedabad | Ahmedabad | Direct portal | Dec 5 | [Apply →](https://tivrin.com/jobs/relationship-officer-811-digital-banking-kotak-811-sales-ahmedabad-kotak-mahindra-bank-ahmedabad-771055) |
+| **Crescendo Global** | Senior Associate, Treasury - Payments | Bengaluru | Direct portal | Dec 5 | [Apply →](https://tivrin.com/jobs/senior-associate-treasury-payments-crescendo-global-bengaluru-770693) |
+| **Interpolitan Money** | Treasury Payments & Reconciliations - Mumbai | Mumbai | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/treasury-payments-and-reconciliations-mumbai-interpolitan-money-mumbai-770098) |
+| **DBS Bank India** | senior Officer, Personal Banker Officer, Current Account, Consumer Banking… | Hubballi | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/senior-officer-personal-banker-officer-current-account-consumer-banking-group-dbs-bank-india-hubballi-769978) |
+| **FeverUp** | Senior Finance Associate | Mumbai | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/senior-finance-associate-feverup-mumbai-769474) |
+| **PricewaterhouseCoopers Service Delivery Center (Bangalore)** | Financial Accounting - Senior Manager | Hyderabad | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/financial-accounting-senior-manager-pricewaterhousecoopers-service-delivery-center-bangalore-hyderabad-766640) |
+| **Expedia Online Travel Sv** | Finance Manager | Bengaluru | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/finance-manager-expedia-online-travel-sv-bengaluru-765433) |
+| **Haleon** | Finance Analyst | Bengaluru | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/finance-analyst-haleon-bengaluru-764580) |
+| **Equitas Small Finance Bank** | Credit Officer | Solapur, Osmanabad +2 more | Direct portal | Dec 5 | [Apply →](https://tivrin.com/jobs/credit-officer-equitas-small-finance-bank-solapur-771393) |
+| **Deloitte India** | Manager \| Credit Risk Quant \| Kolkata \| Regulatory & Financial Risk | Kolkata | Direct portal | Dec 5 | [Apply →](https://tivrin.com/jobs/manager-credit-risk-quant-kolkata-regulatory-and-financial-risk-deloitte-india-kolkata-771258) |
+| **Deloitte India** | Deputy Manager \| Credit Risk Quant \| Delhi \| Regulatory & Financial Risk | Delhi | Direct portal | Dec 5 | [Apply →](https://tivrin.com/jobs/deputy-manager-credit-risk-quant-delhi-regulatory-and-financial-risk-deloitte-india-delhi-771257) |
+| **Deloitte India** | Deputy Manager \| Credit Risk Quant \| Kolkata \| Regulatory & Financial Risk | Kolkata | Direct portal | Dec 5 | [Apply →](https://tivrin.com/jobs/deputy-manager-credit-risk-quant-kolkata-regulatory-and-financial-risk-deloitte-india-kolkata-771256) |
+| **Kimberlyclark** | Credit Analyst II | Pune | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/credit-analyst-ii-kimberlyclark-pune-769936) |
+| **IDFC FIRST Bank** | Senior Analyst - Credit Administration | Bengaluru | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/senior-analyst-credit-administration-idfc-first-bank-bengaluru-769074) |
+| **Deutsche Bank** | Credit Risk Officer - Wealth Management, AS | Mumbai | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/credit-risk-officer-wealth-management-as-deutsche-bank-mumbai-767840) |
+| **Deutsche Bank** | Credit Officer - Global Credit Analytics Function - AVP/Associate | Mumbai | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/credit-officer-global-credit-analytics-function-avp-associate-deutsche-bank-mumbai-767836) |
+| **Deutsche Bank** | Credit Officer Wealth Management, VP | Mumbai | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/credit-officer-wealth-management-vp-deutsche-bank-mumbai-767834) |
+| **Citi** | Banking Operations Analyst -Credit Bureau Dispute | Pune | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/banking-operations-analyst-credit-bureau-dispute-match-me-resume-match-citi-pune-764532) |
+| **Nium** | Senior Analyst - FP&A | Mumbai | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/senior-analyst-fpanda-nium-mumbai-754399) |
+| **Societe Generale** | Senior Analyst - Market Risk/PNL - Risks - Bangalore, India | Bengaluru | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/senior-analyst-market-risk-pnl-societe-generale-bengaluru-761960) |
+| **Societe Generale** | Senior Analyst - Market Risk/PNL | Bengaluru | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/senior-analyst-market-risk-pnl-societe-generale-bengaluru-760015) |
+| **Mashreq Careers** | AVP-Treasury Product Controller | Bengaluru | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/avp-treasury-product-controller-mashreq-careers-bengaluru-757373) |
 | **Forvis Mazars India** | Global Infrastructure Finance – Model Audit (Assistant Manager) | Pune | Direct portal | Dec 3 | [Apply →](https://tivrin.com/jobs/global-infrastructure-finance-model-audit-assistant-manager-forvis-mazars-india-pune-749124) |
-| **Genpact** | Sr. Specialist - F&A - FP&A 4C | Gurugram | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/sr-specialist-fanda-fpanda-4c-genpact-gurugram-749601) |
-| **HP** | Controllership-Financial Analyst | Bengaluru | Direct portal | Dec 3 | [Apply →](https://tivrin.com/jobs/controllership-financial-analyst-hp-bengaluru-747253) |
-| **Kotak Mahindra Bank** | Elite Banker-Business Banking-Outbound_BRANCH BANKING_0468_1484_1020689 | Mumbai | Direct portal | Dec 3 | [Apply →](https://tivrin.com/jobs/elite-banker-business-banking-outbound-branch-banking-0468-1484-1020689-kotak-mahindra-bank-mumbai-744759) |
-| **Whatfix** | Finance Intern (6 months Internship) | Bengaluru | Direct portal | Dec 3 | [Apply →](https://tivrin.com/jobs/finance-intern-6-months-internship-whatfix-bengaluru-749069) |
-| **Aditya Birla Group** | AH Taxation,Treasury, & AR | Kuppam | Direct portal | Dec 3 | [Apply →](https://tivrin.com/jobs/ah-taxation-treasury-and-ar-aditya-birla-group-kuppam-748476) |
-| **Nature Conservancy India Solutions** | Finance Associate | Delhi | Direct portal | Dec 3 | [Apply →](https://tivrin.com/jobs/finance-associate-nature-conservancy-india-solutions-delhi-748177) |
-| **Ascendion** | Manager - Cost Controllership | Pune | Direct portal | Dec 3 | [Apply →](https://tivrin.com/jobs/manager-cost-controllership-ascendion-pune-747381) |
-| **Citi** | Finance Issue Management, Assistant Vice President | Mumbai | Direct portal | Dec 3 | [Apply →](https://tivrin.com/jobs/finance-issue-management-assistant-vice-president-match-me-resume-match-citi-mumbai-747342) |
-| **WNS** | REF115015U-Assistant Manager - (Treasury)-Job location Gurgaon-US shift… | Gurugram | Direct portal | Dec 3 | [Apply →](https://tivrin.com/jobs/ref115015u-assistant-manager-treasury-job-location-gurgaon-us-shift-6-30pm-to-3-30am-wns-gurugram-744308) |
+| **Wells Fargo** | Securities Research Associate - CIB Corporate Banking- AVP | Bengaluru | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/securities-research-associate-cib-corporate-banking-avp-wells-fargo-bengaluru-756728) |
+| **Global Surface** | Finance Manager | Jaipur | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/finance-manager-global-surface-jaipur-761837) |
+| **Sumitomo Mitsui Banking Corporation (SMBC)** | Senior Analyst - Credit Administration | Mumbai | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/senior-analyst-credit-administration-sumitomo-mitsui-banking-corporation-smbc-india-756833) |
 | **Moody's** | Financial Data Analyst | Bengaluru | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/financial-data-analyst-moody-s-bengaluru-750775) |
+| **Barclays** | Counterparty Credit Risk (Analyst) | Mumbai | Direct portal | Dec 3 | [Apply →](https://tivrin.com/jobs/counterparty-credit-risk-analyst-barclays-mumbai-765256) |
 | **G-Xchange** | Credit Risk Analyst | Delhi | Direct portal | Dec 3 | [Apply →](https://tivrin.com/jobs/credit-risk-analyst-g-xchange-delhi-747905) |
-| **WTW External Careers Site** | Early Careers: 2027 Graduate Actuarial Analyst - Retirement… | Gurugram | Direct portal | Dec 3 | [Apply →](https://tivrin.com/jobs/early-careers-2027-graduate-actuarial-analyst-retirement-consulting-gurugram-wtw-external-careers-site-gurugram-742993) |
-| **KPMG Global Services** | Consultant : M&A Tech | Bengaluru | Direct portal | Dec 2 | [Apply →](https://tivrin.com/jobs/consultant-manda-tech-kpmg-global-services-gurugram-741569) |
-| **KPMG Global Services** | Assistant Manager : M&A Tech | Bengaluru | Direct portal | Dec 2 | [Apply →](https://tivrin.com/jobs/assistant-manager-manda-tech-kpmg-global-services-gurugram-741561) |
-| **Godrej Industries Group** | Manager - Finance | Mumbai | Direct portal | Dec 2 | [Apply →](https://tivrin.com/jobs/manager-finance-godrej-industries-group-mumbai-738287) |
-| **Kotak Mahindra Bank** | Portfolio Relationship Manager - WC_Working Capital_0412_2618_1046587 | Ahmedabad | Direct portal | Dec 3 | [Apply →](https://tivrin.com/jobs/portfolio-relationship-manager-wc-working-capital-0412-2618-1046587-kotak-mahindra-bank-ahmedabad-742964) |
-| **Kotak Mahindra Bank** | Deputy Branch Manager-Outbound_Branch Banking-Relationship Management_Jaipur | Jaipur +2 more | Direct portal | Dec 3 | [Apply →](https://tivrin.com/jobs/deputy-branch-manager-outbound-branch-banking-relationship-management-jaipur-kotak-mahindra-bank-jaipur-742948) |
-| **Kent Careers** | Lead Project Controller | Mumbai | Direct portal | Dec 2 | [Apply →](https://tivrin.com/jobs/lead-project-controller-kent-careers-india-744290) |
-| **MODIFI GmbH** | Assistant Treasury Manager | Mumbai | Direct portal | Dec 3 | [Apply →](https://tivrin.com/jobs/assistant-treasury-manager-modifi-gmbh-mumbai-750774) |
-| **Genpact** | Sr. Specialist - F&A - Treasury 4C | Bengaluru | Direct portal | Dec 3 | [Apply →](https://tivrin.com/jobs/sr-specialist-fanda-treasury-4c-genpact-bengaluru-749648) |
-| **H&M Group** | Finance & Hub Controller | Bengaluru | Direct portal | Dec 3 | [Apply →](https://tivrin.com/jobs/finance-and-hub-controller-handm-group-bengaluru-742005) |
-| **Maersk GSC (India) P.L.** | Senior Finance Functional Platform Manager (Account-To-Report) | Pune | Direct portal | Dec 2 | [Apply →](https://tivrin.com/jobs/senior-finance-functional-platform-manager-account-to-report-maersk-gsc-india-p-l-pune-748321) |
-| **G-Xchange** | Finance Business Advisory Manager | Delhi | Direct portal | Dec 2 | [Apply →](https://tivrin.com/jobs/finance-business-advisory-manager-g-xchange-delhi-747906) |
-| **Marsh McLennan** | Senior Analyst - Finance & Accounting | Pune | Hybrid | Dec 2 | [Apply →](https://tivrin.com/jobs/senior-analyst-finance-and-accounting-marsh-mclennan-pune-739937) |
-| **Goldman Sachs** | Risk - Credit Risk - Associate - Bengaluru | Bengaluru | Direct portal | Dec 2 | [Apply →](https://tivrin.com/jobs/risk-credit-risk-associate-bengaluru-goldman-sachs-bengaluru-741183) |
-| **Goldman Sachs** | Asset & Wealth Management-Private Bank Underwriting- Analyst- Bengaluru | Bengaluru | Direct portal | Dec 2 | [Apply →](https://tivrin.com/jobs/asset-and-wealth-management-private-bank-underwriting-analyst-bengaluru-goldman-sachs-bengaluru-741181) |
+| **Muthoot Fincorp** | CREDIT OFFICER | Chennai, Puducherry | Direct portal | Dec 3 | [Apply →](https://tivrin.com/jobs/credit-officer-muthoot-fincorp-chennai-757535) |
+| **Amazon** | Financial Analyst II, IN Stores Finance | Bengaluru | Direct portal | Dec 3 | [Apply →](https://tivrin.com/jobs/financial-analyst-ii-in-stores-finance-amazon-bengaluru-756017) |
+| **JPMorgan Chase** | Lead Credit Officer - VP | Mumbai | Direct portal | Dec 3 | [Apply →](https://tivrin.com/jobs/lead-credit-officer-vp-jpmorgan-chase-mumbai-754048) |
+| **Revantage** | Associate, DCM – Debt Portfolio Management & Lifecycle Execution | Bengaluru | Direct portal | Dec 2 | [Apply →](https://tivrin.com/jobs/associate-dcm-debt-portfolio-management-and-lifecycle-execution-revantage-bengaluru-761440) |
+| **Revantage** | Analyst II, DCM – Debt Valuations & Fund Reporting | Bengaluru | Direct portal | Dec 2 | [Apply →](https://tivrin.com/jobs/analyst-ii-dcm-debt-valuations-and-fund-reporting-revantage-bengaluru-761439) |
 | **Meesho** | Manager- M&A | Bengaluru | Direct portal | Dec 2 | [Apply →](https://tivrin.com/jobs/manager-manda-meesho-bengaluru-736694) |
 | **Citi** | Corporate Credit Underwriting - Leveraged Finance - Officer | Mumbai | Direct portal | Dec 1 | [Apply →](https://tivrin.com/jobs/corporate-credit-underwriting-leveraged-finance-officer-match-me-resume-match-citi-mumbai-735566) |
 | **Citi** | Corporate Credit Analysis - Singapore Coverage - Officer | Mumbai | Direct portal | Dec 1 | [Apply →](https://tivrin.com/jobs/corporate-credit-analysis-singapore-coverage-officer-match-me-resume-match-citi-mumbai-735560) |
-| **Goldman Sachs** | Asset & Wealth Management, Investment Grade Private Credit / Structured… | Bengaluru | Direct portal | Dec 1 | [Apply →](https://tivrin.com/jobs/asset-and-wealth-management-investment-grade-private-credit-structured-corporate-credit-analyst-bengaluru-goldman-sachs-bengaluru-731633) |
-| **Weekday AI** | Senior Manager Corporate Finance Compliance Operations | Mumbai | Direct portal | Dec 2 | [Apply →](https://tivrin.com/jobs/senior-manager-corporate-finance-compliance-operations-weekday-ai-mumbai-749887) |
-| **IDFC FIRST Bank** | Business Portfolio Manager - Supply Chain Finance | Mumbai | Direct portal | Dec 1 | [Apply →](https://tivrin.com/jobs/business-portfolio-manager-supply-chain-finance-idfc-first-bank-mumbai-737891) |
+| **CLSA** | Analyst, Corporate Finance & Capital Markets | Mumbai | Direct portal | Dec 1 | [Apply →](https://tivrin.com/jobs/analyst-corporate-finance-and-capital-markets-clsa-mumbai-763550) |
+| **Kent Careers** | Lead Project Controller | Mumbai | Direct portal | Dec 2 | [Apply →](https://tivrin.com/jobs/lead-project-controller-kent-careers-india-744290) |
 | **Muthoot Fincorp** | AREA CREDIT MANAGER - SCF | Jaipur +1 more | Direct portal | Dec 2 | [Apply →](https://tivrin.com/jobs/area-credit-manager-scf-muthoot-fincorp-jaipur-741926) |
-| **Ansell** | Assoc Analyst, Credit & Collection.Finance & Accounting.Credit & Collections | Navi Mumbai | Direct portal | Dec 1 | [Apply →](https://tivrin.com/jobs/assoc-analyst-credit-and-collection-finance-and-accounting-credit-and-collections-ansell-navi-mumbai-741052) |
-| **Gallagher** | Lead Specialist - Risk Analytics - Actuarial | Mumbai | Direct portal | Dec 1 | [Apply →](https://tivrin.com/jobs/lead-specialist-risk-analytics-actuarial-gallagher-mumbai-734016) |
-| **Marketscope** | Credit Analyst (ID 1462) | Gurugram, Uttar Pradesh | Direct portal | Dec 1 | [Apply →](https://tivrin.com/jobs/credit-analyst-id-1462-marketscope-gurugram-739917) |
-| **HSBC** | Portfolio Management, FPM,/Lead Analyst, Portfolio Finances | Hyderabad | Direct portal | Dec 1 | [Apply →](https://tivrin.com/jobs/portfolio-management-fpm-lead-analyst-portfolio-finances-hsbc-hyderabad-747128) |
-| **Career Site** | Credit Officer | Chennai | Direct portal | Dec 1 | [Apply →](https://tivrin.com/jobs/credit-officer-career-site-chennai-737489) |
-| **Techdome** | Credit & Financial Analyst – CMA Data, Project Reports (DPR) & MSME Loans | Hyderabad, Indore | Direct portal | Dec 1 | [Apply →](https://tivrin.com/jobs/credit-and-financial-analyst-cma-data-project-reports-dpr-and-msme-loans-techdome-hyderabad-730232) |
-| **JPMorgan Chase** | Valuation Controller - Associate | Bengaluru | Direct portal | Nov 30 | [Apply →](https://tivrin.com/jobs/valuation-controller-associate-jpmorgan-chase-bengaluru-730308) |
+| **Wells Fargo** | Securities Research Manager – Credit Portfolio & Relationship Management (VP) | Hyderabad | Direct portal | Dec 1 | [Apply →](https://tivrin.com/jobs/securities-research-manager-credit-portfolio-and-relationship-management-vp-wells-fargo-hyderabad-757672) |
+| **Ms** | Equity Research, Analyst – Technology services sector, Research, Mumbai | Mumbai | Direct portal | Nov 30 | [Apply →](https://tivrin.com/jobs/equity-research-analyst-technology-services-sector-research-mumbai-ms-mumbai-759716) |
 | **Guidepoint** | US Credit Research Analyst | Remote | Remote | Nov 25 | [Apply →](https://tivrin.com/jobs/us-credit-research-analyst-guidepoint-mumbai-681143) |
 | **Mercor** | Banking Specialist - Fully Remote \| Up to $120/hr | Remote | Remote | Nov 24 | [Apply →](https://tivrin.com/jobs/banking-specialist-fully-remote-up-to-120-hr-mercor-mumbai-732920) |
-| **Deutsche Bank** | CPM Credit Analyst, Senior Analyst, AS / AVP | Mumbai | Direct portal | Nov 27 | [Apply →](https://tivrin.com/jobs/cpm-credit-analyst-senior-analyst-as-avp-deutsche-bank-mumbai-727501) |
-| **Deloitte India** | Assistant Manager \| Financial Due Diligence \| Hyderabad \| M&A-Transaction… | Hyderabad | Direct portal | Nov 26 | [Apply →](https://tivrin.com/jobs/assistant-manager-financial-due-diligence-hyderabad-manda-transaction-diligence-execution-and-rep-deloitte-india-hyderabad-688804) |
-| **Deloitte India** | Deputy Manager \| Financial Due Diligence \| Chennai \| M&A-Transaction… | Chennai | Direct portal | Nov 26 | [Apply →](https://tivrin.com/jobs/deputy-manager-financial-due-diligence-chennai-manda-transaction-diligence-execution-and-reportin-deloitte-india-chennai-688773) |
-| **IIMB** | Research Associate – The Tony James Centre for Private Equity and Venture… | Bengaluru | Direct portal | Nov 26 | [Apply →](https://tivrin.com/jobs/research-associate-the-tony-james-centre-for-private-equity-and-venture-capital-iimb-bengaluru-696933) |
-| **Mercor** | Financial Services Expert - Rubrics | Remote | Remote | Nov 22 | [Apply →](https://tivrin.com/jobs/financial-services-expert-rubrics-mercor-mumbai-722937) |
-| **Neuraleap Technologies (Super Scholar)** | AVP- Investment Banking (Consumer) | Mumbai | Direct portal | Nov 26 | [Apply →](https://tivrin.com/jobs/avp-investment-banking-consumer-neuraleap-technologies-super-scholar-mumbai-741715) |
-| **JPMorgan Chase** | Tech Risk and Controls Senior Associate | Bengaluru | Direct portal | Nov 25 | [Apply →](https://tivrin.com/jobs/tech-risk-and-controls-senior-associate-jpmorgan-chase-bengaluru-685691) |
-| **EY** | EYP - Financial Restructuring - Staff - Contractor | Kochi | Direct portal | Nov 24 | [Apply →](https://tivrin.com/jobs/eyp-financial-restructuring-staff-contractor-ey-kochi-732109) |
-| **Newton Scxhool** | Equity Focussed Financial Analyst | Gurugram | Direct portal | Nov 21 | [Apply →](https://tivrin.com/jobs/equity-focussed-financial-analyst-newton-scxhool-gurugram-666780) |
 
 <p align="right"><a href="#global-finance-audit-fpa-ca--consulting-jobs-2026">↑ Back to top</a></p>
 
@@ -205,44 +205,42 @@ claude mcp add --transport http tivrin-public https://tivrin.com/mcp/public
 
 | Company | Role | Location | Pay / Mode | Posted | Apply |
 | :--- | :--- | :--- | :--- | :---: | :---: |
-| **HP** | Junior Financial Analyst (m/f) | Bengaluru | ₹74k a month | Dec 3 | [Apply →](https://tivrin.com/jobs/junior-financial-analyst-m-f-hp-bengaluru-747252) |
-| **Weekday AI** | Finance Analyst - Treasury | Bengaluru | ₹1 L–₹8 L a year | Dec 2 | [Apply →](https://tivrin.com/jobs/finance-analyst-treasury-weekday-ai-bengaluru-749827) |
-| **Emerald AI** | Senior Associate, FP&A | Remote | Remote | Dec 2 | [Apply →](https://tivrin.com/jobs/senior-associate-fpanda-emerald-ai-gurugram-738259) |
-| **TELUS Digital** | General Finance Analyst II | Remote | Remote | Dec 1 | [Apply →](https://tivrin.com/jobs/general-finance-analyst-ii-telus-digital-bengaluru-736079) |
-| **Citi** | Technology Financial Governance Lead Analyst | Mumbai | Direct portal | Dec 3 | [Apply →](https://tivrin.com/jobs/technology-financial-governance-lead-analyst-match-me-resume-match-citi-mumbai-747329) |
-| **WNS** | Assistant Manager -Financial Planning & Analysis (5-7 years)- Night Shifts… | Gurugram | Direct portal | Dec 3 | [Apply →](https://tivrin.com/jobs/assistant-manager-financial-planning-and-analysis-5-7-years-night-shifts-3-30pm-to-12-30am-gurgaon-wfo-only-wns-gurugram-744310) |
-| **Capgemini** | Finance Planning & Analysis Specialist | Pune | Direct portal | Dec 3 | [Apply →](https://tivrin.com/jobs/finance-planning-and-analysis-specialist-capgemini-pune-743666) |
-| **Eaton** | Senior Analyst Audit | Pune | Direct portal | Dec 3 | [Apply →](https://tivrin.com/jobs/senior-analyst-audit-eaton-pune-747097) |
-| **Radisson Hotel Group** | Assistant Manager Finance | Makronia | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/assistant-manager-finance-radisson-hotel-group-madhya-pradesh-749499) |
-| **Eurofins** | Trainee - Finance | Bengaluru | Direct portal | Dec 3 | [Apply →](https://tivrin.com/jobs/trainee-finance-eurofins-bengaluru-748058) |
-| **People Interactive (I)** | Finance Executive - Revenue Accounting & Reconciliation | Mumbai | Direct portal | Dec 3 | [Apply →](https://tivrin.com/jobs/finance-executive-revenue-accounting-and-reconciliation-people-interactive-i-mumbai-746418) |
-| **Equitas Small Finance Bank** | Area Risk Manager | Pune | Direct portal | Dec 3 | [Apply →](https://tivrin.com/jobs/area-risk-manager-equitas-small-finance-bank-pune-745122) |
-| **Kotak Mahindra Bank** | Senior Area Collections Manager_Two Wheeler Finance-Collection_Bangalore | Bengaluru | Direct portal | Dec 3 | [Apply →](https://tivrin.com/jobs/senior-area-collections-manager-two-wheeler-finance-collection-bangalore-kotak-mahindra-bank-bengaluru-744737) |
-| **IHCL (Taj Hotels)** | Finance Associate | Jaipur | Direct portal | Dec 3 | [Apply →](https://tivrin.com/jobs/finance-associate-ihcl-taj-hotels-india-743892) |
-| **Capgemini** | Associate Finance Controller | Navi Mumbai | Direct portal | Dec 3 | [Apply →](https://tivrin.com/jobs/associate-finance-controller-capgemini-navi-mumbai-743686) |
-| **Bajaj Finance** | Area Manager - Used Car Finance | Nashik | Direct portal | Dec 3 | [Apply →](https://tivrin.com/jobs/area-manager-used-car-finance-bajaj-finance-nashik-743572) |
-| **Bajaj Finance** | Assistant Manager - Lifestyle Finance | Bharuch +8 more | Direct portal | Dec 3 | [Apply →](https://tivrin.com/jobs/assistant-manager-lifestyle-finance-bajaj-finance-bharuch-743568) |
-| **Genpact** | Sr. Specialist - R&C - Credit Risk Management 4C | Gurugram | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/sr-specialist-randc-credit-risk-management-4c-genpact-gurugram-749609) |
-| **Aditya Birla Group** | Area Credit Manager - Retail Secured - Chandigarh | Chandigarh | Direct portal | Dec 3 | [Apply →](https://tivrin.com/jobs/area-credit-manager-retail-secured-chandigarh-aditya-birla-group-chandigarh-748472) |
-| **AstraZeneca** | Finance Governance Director | Bengaluru | Direct portal | Dec 3 | [Apply →](https://tivrin.com/jobs/finance-governance-director-astrazeneca-bengaluru-747963) |
-| **NAMI** | Manager - Risk Management | Mumbai | Direct portal | Dec 3 | [Apply →](https://tivrin.com/jobs/manager-risk-management-nami-mumbai-746999) |
-| **Adani Group** | Team Member - FP&A - Planning, Budgeting and Business Performance Reporting | Ahmedabad | Direct portal | Dec 3 | [Apply →](https://tivrin.com/jobs/team-member-fpanda-planning-budgeting-and-business-performance-reporting-adani-group-ahmedabad-749466) |
-| **PepsiCo** | Associate Manager- Finance | Hyderabad | Direct portal | Dec 3 | [Apply →](https://tivrin.com/jobs/associate-manager-finance-pepsico-hyderabad-741866) |
-| **Amazon** | Finance Manager, INFC | Bengaluru | Direct portal | Dec 2 | [Apply →](https://tivrin.com/jobs/finance-manager-infc-amazon-bengaluru-741503) |
-| **Amazon** | Financial Analyst, GFS FP&A | Bengaluru | Direct portal | Dec 2 | [Apply →](https://tivrin.com/jobs/financial-analyst-gfs-fpanda-amazon-bengaluru-741453) |
-| **ICON** | Financial Analyst II | Chennai | Hybrid | Dec 3 | [Apply →](https://tivrin.com/jobs/financial-analyst-ii-icon-chennai-749334) |
-| **JPMorgan Chase** | Financial Controller - Analyst | Mumbai | Direct portal | Dec 2 | [Apply →](https://tivrin.com/jobs/financial-controller-analyst-jpmorgan-chase-mumbai-739981) |
-| **Teva** | Finance Operation Analyst I | Bengaluru | Direct portal | Dec 2 | [Apply →](https://tivrin.com/jobs/finance-operation-analyst-i-teva-bengaluru-747390) |
-| **The Citco Group** | Operations Analyst-Senior Treasury Operations | Pune | Direct portal | Dec 2 | [Apply →](https://tivrin.com/jobs/operations-analyst-senior-treasury-operations-the-citco-group-pune-744352) |
-| **KONE Elevator India P.Ltd** | Business Controller | Chennai | Direct portal | Dec 2 | [Apply →](https://tivrin.com/jobs/business-controller-kone-elevator-india-p-ltd-chennai-739706) |
-| **Bajaj Finance** | Deputy Manager - Business Loans - Underwriting North2 | Robertsganj +2 more | Direct portal | Dec 2 | [Apply →](https://tivrin.com/jobs/deputy-manager-business-loans-underwriting-north2-bajaj-finance-robertsganj-743578) |
-| **Deloitte India** | Associate Director \| SAP EPM: SAC Planning \| Hyderabad \| Finance… | Hyderabad | Direct portal | Dec 2 | [Apply →](https://tivrin.com/jobs/associate-director-sap-epm-sac-planning-hyderabad-finance-transformation-business-finance-deloitte-india-hyderabad-737279) |
-| **Blitz** | Business Finance Associate | Bengaluru | Direct portal | Dec 2 | [Apply →](https://tivrin.com/jobs/business-finance-associate-blitz-bengaluru-736621) |
-| **Mondelez International** | Manager Commercial Finance Ecommerce | Mumbai | Direct portal | Dec 2 | [Apply →](https://tivrin.com/jobs/manager-commercial-finance-ecommerce-mondelez-international-mumbai-741808) |
-| **Airpay** | Executive – Reconciliation, Settlement & Chargeback | Mumbai | Direct portal | Dec 2 | [Apply →](https://tivrin.com/jobs/executive-reconciliation-settlement-and-chargeback-airpay-mumbai-736796) |
-| **Honeywell** | Sr. Finance Analyst | Bengaluru | Direct portal | Dec 2 | [Apply →](https://tivrin.com/jobs/sr-finance-analyst-honeywell-bengaluru-742055) |
-| **Goldman Sachs** | Asset & Wealth Management - Ayco WSS - Analyst : CA Fresher - Bengaluru | Bengaluru | Direct portal | Dec 1 | [Apply →](https://tivrin.com/jobs/asset-and-wealth-management-ayco-wss-analyst-ca-fresher-bengaluru-goldman-sachs-bengaluru-741186) |
-| **ICON** | Supervisor, Finance Business Partnering | Chennai | Direct portal | Dec 2 | [Apply →](https://tivrin.com/jobs/supervisor-finance-business-partnering-icon-chennai-749335) |
+| **eBay** | SAP Finance Analyst | Remote | Remote | Dec 4 | [Apply →](https://tivrin.com/jobs/sap-finance-analyst-ebay-india-770505) |
+| **Accenture** | Financial Plan & Analysis Senior Analyst | Gurugram | Direct portal | Dec 5 | [Apply →](https://tivrin.com/jobs/financial-plan-and-analysis-senior-analyst-accenture-gurugram-770769) |
+| **Accenture** | Financial Plan & Analysis Analyst | Gurugram | Direct portal | Dec 5 | [Apply →](https://tivrin.com/jobs/financial-plan-and-analysis-analyst-accenture-gurugram-770768) |
+| **Accenture** | Financial Plan & Analysis Specialist | Gurugram | Direct portal | Dec 5 | [Apply →](https://tivrin.com/jobs/financial-plan-and-analysis-specialist-accenture-gurugram-770753) |
+| **Warner Bros. Discovery** | Senior Analyst FP&A | Hyderabad | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/senior-analyst-fpanda-warner-bros-discovery-hyderabad-770443) |
+| **Discovery Communications India** | Senior Analyst FP&A | Hyderabad | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/senior-analyst-fpanda-discovery-communications-india-hyderabad-769975) |
+| **BCG** | Finance Analyst – Global Cost Sharing & Enterprise Structure | Gurugram | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/finance-analyst-global-cost-sharing-and-enterprise-structure-bcg-gurugram-769919) |
+| **Aster DM Healthcare** | Senior Executive.Finance & Accounts.Aster Global Centre - India | Kozhikode | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/senior-executive-finance-and-accounts-aster-global-centre-india-aster-dm-healthcare-kozhikode-769721) |
+| **IN1 Cigna Health Solutions** | Accounting Analyst/ Financial analysis Analyst - Cigna Healthcare | Bengaluru | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/accounting-analyst-financial-analysis-analyst-cigna-healthcare-in1-cigna-health-solutions-bengaluru-765881) |
+| **Crescendo Global** | SRA - Financial Resource Management-Mumbai-3-5yrs | Mumbai | Direct portal | Dec 5 | [Apply →](https://tivrin.com/jobs/sra-financial-resource-management-mumbai-3-5yrs-crescendo-global-mumbai-772917) |
+| **Deloitte India** | Assistant Manager \| Credit Risk Quant \| Kolkata \| Regulatory & Financial Risk | Kolkata | Direct portal | Dec 5 | [Apply →](https://tivrin.com/jobs/assistant-manager-credit-risk-quant-kolkata-regulatory-and-financial-risk-deloitte-india-kolkata-771255) |
+| **Assurant** | Sr. Vendor Risk Analyst | Bengaluru, Chennai, Hyderabad | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/sr-vendor-risk-analyst-assurant-bengaluru-769631) |
+| **IDFC FIRST Bank** | Senior FI Risk Analyst | Mumbai | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/senior-fi-risk-analyst-idfc-first-bank-mumbai-769067) |
+| **Ascensus Global Services** | Associate Financial Analyst, Client Onboarding - India | Hyderabad | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/associate-financial-analyst-client-onboarding-india-ascensus-global-services-hyderabad-768172) |
+| **Citi** | VP-In-Business Risk 1LOD Lead Analyst – Sanctions | Mumbai | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/vp-in-business-risk-1lod-lead-analyst-sanctions-match-me-resume-match-citi-mumbai-764531) |
+| **HP** | Contra Financial Analyst EMEA (m/f) | Bengaluru | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/contra-financial-analyst-emea-m-f-hp-bengaluru-764225) |
+| **University Living Accommodations** | Associates/Sr. Associates - Finance | Noida | Direct portal | Dec 5 | [Apply →](https://tivrin.com/jobs/associates-sr-associates-finance-university-living-accommodations-noida-773037) |
+| **Marriott International** | Finance Manager | Kochi | Direct portal | Dec 5 | [Apply →](https://tivrin.com/jobs/finance-manager-marriott-international-kochi-771032) |
+| **Equitas Small Finance Bank** | Field Risk Officer | Chitradurga | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/field-risk-officer-equitas-small-finance-bank-chitradurga-770550) |
+| **Unilever** | Senior Finance Executive | Kolkata | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/senior-finance-executive-unilever-kolkata-770093) |
+| **Protolabs** | Finance Manager | Hyderabad | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/finance-manager-protolabs-hyderabad-770086) |
+| **BT Group** | R2R Finance Specialist | Gurugram | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/r2r-finance-specialist-bt-group-gurugram-768532) |
+| **Max Life Insurance** | Relationship Associate - Bharat Banking | Delhi | Direct portal | Dec 5 | [Apply →](https://tivrin.com/jobs/relationship-associate-bharat-banking-max-life-insurance-delhi-773074) |
+| **Max Life Insurance** | Relationship Associate - Credit Life | Jaipur +1 more | Direct portal | Dec 5 | [Apply →](https://tivrin.com/jobs/relationship-associate-credit-life-max-life-insurance-jaipur-773073) |
+| **Abacus Consultants** | Credit Manager Inventory Funding | Thane | Direct portal | Dec 5 | [Apply →](https://tivrin.com/jobs/credit-manager-inventory-funding-abacus-consultants-thane-772864) |
+| **Muthoot Fincorp** | RELATIONSHIP OFFICER - CREDIT BUILDER | Visakhapatnam, Ongole, Guntur +… | Direct portal | Dec 5 | [Apply →](https://tivrin.com/jobs/relationship-officer-credit-builder-muthoot-fincorp-visakhapatnam-771961) |
+| **Ruddham Consulting** | UK Finance Manager | Udaipur | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/uk-finance-manager-ruddham-consulting-udaipur-761848) |
+| **Bajaj Finance** | Deputy Unit Manager - Financial Planning & Analysis | Pune | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/deputy-unit-manager-financial-planning-and-analysis-bajaj-finance-pune-760572) |
+| **NIIT** | SENIOR ACCOUNT EXECUTIVE - BUSINESS FINANCE | Gurugram | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/senior-account-executive-business-finance-niit-gurugram-756024) |
+| **CO_AFSSA Apex Fund Services S.A.** | Finance Business Manager- Assistant Vice President | Pune | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/finance-business-manager-assistant-vice-president-co-afssa-apex-fund-services-s-a-pune-753563) |
+| **Diageo Business Services** | GBS Finance Manager | Bengaluru | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/gbs-finance-manager-diageo-business-services-bengaluru-753163) |
+| **Kotak Mahindra Bank** | Elite Banker-Business Banking-Outbound_BRANCH BANKING_0468_8087_1087091 | Bengaluru | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/elite-banker-business-banking-outbound-branch-banking-0468-8087-1087091-kotak-mahindra-bank-karnataka-758034) |
+| **Genpact** | Sr. Specialist - F&A - FP&A 4C | Gurugram | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/sr-specialist-fanda-fpanda-4c-genpact-gurugram-749601) |
+| **Deutsche Bank** | Business Finance, Analyst | Mumbai | Direct portal | Dec 3 | [Apply →](https://tivrin.com/jobs/business-finance-analyst-deutsche-bank-mumbai-767855) |
+| **Bajaj Finance** | Deputy Manager - Business Loans - Underwriting South2 | Warangal (Warangal Rural) +1 more | Direct portal | Dec 3 | [Apply →](https://tivrin.com/jobs/deputy-manager-business-loans-underwriting-south2-bajaj-finance-warangal-warangal-rural-760826) |
+| **Bajaj Finance** | Deputy Manager - Business Loans - Underwriting West | Kolhapur | Direct portal | Dec 3 | [Apply →](https://tivrin.com/jobs/deputy-manager-business-loans-underwriting-west-bajaj-finance-kolhapur-760811) |
 
 <p align="right"><a href="#global-finance-audit-fpa-ca--consulting-jobs-2026">↑ Back to top</a></p>
 
@@ -254,61 +252,61 @@ claude mcp add --transport http tivrin-public https://tivrin.com/mcp/public
 
 | Company | Role | Location | Pay / Mode | Posted | Apply |
 | :--- | :--- | :--- | :--- | :---: | :---: |
-| **Dash Technologies** | Executive - Accounts Payable | Ahmedabad | ₹30k–₹40k a month | Dec 4 | [Apply →](https://tivrin.com/jobs/executive-accounts-payable-dash-technologies-ahmedabad-751388) |
-| **Weekday** | Australian Tax Accountant | Ahmedabad | ₹7.2 L–₹9.6 L a year | Dec 4 | [Apply →](https://tivrin.com/jobs/australian-tax-accountant-weekday-ahmedabad-749545) |
-| **HP** | Cost Accountant / Analyst (m/f) | Bengaluru | ₹1.1 L a year | Dec 2 | [Apply →](https://tivrin.com/jobs/cost-accountant-analyst-m-f-hp-bengaluru-747255) |
-| **Weekday AI** | Australian Tax Accountant | Ahmedabad | ₹7.2 L–₹9.6 L a year | Dec 3 | [Apply →](https://tivrin.com/jobs/australian-tax-accountant-weekday-ai-ahmedabad-749802) |
-| **elevate X solutions** | Senior Accountant | Gurugram | ₹3 L–₹5 L a year | Dec 2 | [Apply →](https://tivrin.com/jobs/senior-accountant-elevate-x-solutions-gurugram-746721) |
+| **Nexus Talentmint** | JR Accountant | Pune | ₹12k–₹15k a month | Dec 4 | [Apply →](https://tivrin.com/jobs/jr-accountant-nexus-talentmint-pune-761910) |
+| **Saurabh Saluja** | Senior Accountant | Gurugram | ₹4.8 L–₹7.5 L a year | Dec 3 | [Apply →](https://tivrin.com/jobs/senior-accountant-saurabh-saluja-gurugram-761735) |
 | **Talent Formula** | UHY Victor LLP - Senior Accountant(Canadian Taxation) | Ahmedabad, Coimbatore, Hyderabad | ₹14 L–₹21 L a year | Dec 2 | [Apply →](https://tivrin.com/jobs/uhy-victor-llp-senior-accountant-canadian-taxation-talent-formula-ahmedabad-739904) |
-| **Zscaler** | Manager, Internal Audit, Risk Management & Investigations | Remote | Remote | Dec 3 | [Apply →](https://tivrin.com/jobs/manager-internal-audit-risk-management-and-investigations-zscaler-india-743106) |
-| **Stake** | Senior SMSF Accountant - Pune, India | Remote | Remote | Dec 2 | [Apply →](https://tivrin.com/jobs/senior-smsf-accountant-pune-india-stake-pune-739442) |
+| **Snowflake** | Auditor, Business | Remote | Remote | Dec 4 | [Apply →](https://tivrin.com/jobs/auditor-business-snowflake-pune-765222) |
+| **Snapscale** | Senior Accountant ( Construction ) Remote (IN) | Remote | Remote | Dec 4 | [Apply →](https://tivrin.com/jobs/senior-accountant-construction-remote-in-snapscale-india-770120) |
+| **RE1055 GE Renewable Energy Technologies** | Lead SOX Auditor | Remote | Remote | Dec 4 | [Apply →](https://tivrin.com/jobs/lead-sox-auditor-re1055-ge-renewable-energy-technologies-gurugram-752624) |
+| **Bacardi** | Manager, Controls Assurance and Advisory | Gurugram | Direct portal | Dec 5 | [Apply →](https://tivrin.com/jobs/manager-controls-assurance-and-advisory-bacardi-india-770706) |
+| **Genpact** | Lead Associate - Controllership - R2R 4A | Noida | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/lead-associate-controllership-r2r-4a-genpact-noida-768344) |
+| **Amdocs** | Internal Auditor Manager | Pune | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/internal-auditor-manager-amdocs-pune-764223) |
+| **Outreach** | Accounting Manager (Shift Hours) | Hyderabad | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/accounting-manager-shift-hours-outreach-hyderabad-770455) |
+| **IBM** | Sr. Process Analyst Finance & Administration Delivery - Order to Cash | Gurugram | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/sr-process-analyst-finance-and-administration-delivery-order-to-cash-ibm-gurugram-769694) |
+| **IBM** | Process Analyst Finance & Administration Delivery - Order to Cash | Gurugram | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/process-analyst-finance-and-administration-delivery-order-to-cash-ibm-gurugram-769692) |
+| **Moody's** | Sr Fin Rptg & Acct Policy Accountant | Gurugram | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/sr-fin-rptg-and-acct-policy-accountant-moody-s-gurugram-768717) |
+| **Rathinam Group of Institutions** | Accountant | Coimbatore | Direct portal | Dec 5 | [Apply →](https://tivrin.com/jobs/accountant-rathinam-group-of-institutions-coimbatore-772879) |
+| **PricewaterhouseCoopers Service Delivery Center (Bangalore)** | Managed Services - General Partner Accounting - Senior Associate | Kolkata, Bengaluru | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/managed-services-general-partner-accounting-senior-associate-pricewaterhousecoopers-service-delivery-center-bangalore-kolkata-766641) |
+| **Schreiber Dynamix Dairies Private** | Accounts Payable Accountant | Pune | Direct portal | Dec 5 | [Apply →](https://tivrin.com/jobs/accounts-payable-accountant-schreiber-dynamix-dairies-private-pune-771296) |
+| **Dalmia Bharat Group** | Accounts Payable Support | Kadapa | Direct portal | Dec 5 | [Apply →](https://tivrin.com/jobs/accounts-payable-support-dalmia-bharat-group-kadapa-771278) |
+| **WNS** | Senior Associate - Accounts Payable (1.5 years + exp invoicing, accounts… | Mumbai | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/senior-associate-accounts-payable-1-5-years-exp-invoicing-accounts-payable-mumbai-5-days-wfo-wns-mumbai-770533) |
+| **WNS** | Assistant Manager - Accounts Payable -(team Handling mandatory) ,… | Mumbai | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/assistant-manager-accounts-payable-team-handling-mandatory-australia-shift-4-30am-to-1-30pm-job-location-thane-wns-mumbai-770532) |
+| **Betsol** | Accounts Receivable Analyst | Bengaluru | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/accounts-receivable-analyst-betsol-bengaluru-770517) |
+| **Vertex Tax Solutions** | Sr. Tax Processing Specialist (India) | Hyderabad | Hybrid | Dec 4 | [Apply →](https://tivrin.com/jobs/sr-tax-processing-specialist-india-vertex-tax-solutions-hyderabad-770362) |
+| **CSC** | Associate Fund Accountant | Bengaluru, Chennai | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/associate-fund-accountant-csc-bengaluru-770236) |
+| **CO_AFSSA Apex Fund Services S.A.** | Fund Accountant - Closed Ended | Bengaluru | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/fund-accountant-closed-ended-co-afssa-apex-fund-services-s-a-bengaluru-769833) |
+| **Fiserv** | Sr Associate, Accounts Payable | Noida | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/sr-associate-accounts-payable-fiserv-noida-769811) |
+| **Adani Group** | Associate General Manager - Estimation & Costing | Mumbai | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/associate-general-manager-estimation-and-costing-adani-group-mumbai-768073) |
+| **RSM** | Manager, Tax Process Strategy & Solutions | Hyderabad | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/manager-tax-process-strategy-and-solutions-rsm-hyderabad-766353) |
+| **Vodafone (VOIS)** | Invoice Processing & Accounts Payable Specialist - VOIS | Pune | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/invoice-processing-and-accounts-payable-specialist-vois-vodafone-vois-pune-764092) |
 | **Oportun** | Senior Accountant (R14389) | Remote | Remote | Dec 1 | [Apply →](https://tivrin.com/jobs/senior-accountant-r14389-oportun-india-730199) |
-| **WNS** | Deputy Manager - Financial Reporting, Consolidation, Group Reporting,… | Mumbai | Direct portal | Dec 3 | [Apply →](https://tivrin.com/jobs/deputy-manager-financial-reporting-consolidation-group-reporting-ifrs-ca-or-ca-inter-wns-mumbai-744314) |
-| **Essar Career Site** | Joint General Manager - Finance & Accounts | Mumbai | Direct portal | Dec 3 | [Apply →](https://tivrin.com/jobs/joint-general-manager-finance-and-accounts-essar-career-site-mumbai-743130) |
-| **Maersk GSC (India) P.L.** | Senior Specialist - Indirect Tax | Pune | Direct portal | Dec 3 | [Apply →](https://tivrin.com/jobs/senior-specialist-indirect-tax-maersk-gsc-india-p-l-pune-748319) |
+| **N L A & Associates** | Internal Auditor | Jaipur | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/internal-auditor-n-l-a-and-associates-jaipur-761854) |
+| **NielsenIQ** | Manager, Internal Audit (Corporate Audit Staff) | Pune | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/manager-internal-audit-corporate-audit-staff-nielseniq-pune-759787) |
+| **Mashreq Careers** | Credit Relationship Manager | Mumbai | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/credit-relationship-manager-mashreq-careers-mumbai-757372) |
+| **Haleon India Consumer Health** | ERP Controls & Assurance Expert | Bengaluru | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/erp-controls-and-assurance-expert-haleon-india-consumer-health-bengaluru-754919) |
+| **Siemens Healthineers** | Senior Auditor - Internal Audit | Bengaluru | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/senior-auditor-internal-audit-siemens-healthineers-bengaluru-753975) |
+| **ERM Global Services** | Consulting Sr Associate, Audit | Bengaluru | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/consulting-sr-associate-audit-erm-global-services-bengaluru-753542) |
+| **Conduent** | Accounting Services Associate II | Kochi | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/accounting-services-associate-ii-conduent-kochi-757906) |
+| **CECO Environmental** | Sr. Specialist, Accounts Receivable | Pune | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/sr-specialist-accounts-receivable-ceco-environmental-pune-757380) |
+| **Vertex Tax Solutions** | Senior Accountant - Greater Hyderabad, India | Hyderabad | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/senior-accountant-greater-hyderabad-india-vertex-tax-solutions-hyderabad-757002) |
+| **Veradigm** | Manager Accounting | Pune | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/manager-accounting-veradigm-pune-756217) |
+| **Maersk GSC (India) P.L.** | Senior Specialist - Indirect Tax | Pune | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/senior-specialist-indirect-tax-maersk-gsc-india-p-l-pune-752799) |
+| **PricewaterhouseCoopers Services** | Tax Services - Tax Controversy and Dispute Resolution - Specialist 3 - CS - G | Chennai | Direct portal | Dec 3 | [Apply →](https://tivrin.com/jobs/tax-services-tax-controversy-and-dispute-resolution-specialist-3-cs-g-pricewaterhousecoopers-services-chennai-768811) |
+| **Cohere Health** | Accountant | Hyderabad | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/accountant-cohere-health-hyderabad-758407) |
+| **TransUnion** | AVP - Accounts Payable | Mumbai | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/avp-accounts-payable-transunion-mumbai-757862) |
+| **Clarivate Analytics** | Sr Accountant | Noida | Hybrid | Dec 4 | [Apply →](https://tivrin.com/jobs/sr-accountant-clarivate-analytics-noida-751548) |
+| **BPM** | Tax Senior Manager - C Corp | Bengaluru | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/tax-senior-manager-c-corp-bpm-bengaluru-755662) |
+| **Xoriant** | Billing Executive | Thane | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/billing-executive-xoriant-thane-755377) |
 | **T R Chadha & Co** | CA Articleship – Audit – Noida | Noida | Direct portal | Dec 3 | [Apply →](https://tivrin.com/jobs/ca-articleship-audit-noida-t-r-chadha-and-co-noida-746971) |
 | **T R Chadha & Co** | CA Articleship – Direct Tax – Noida | Noida | Direct portal | Dec 3 | [Apply →](https://tivrin.com/jobs/ca-articleship-direct-tax-noida-t-r-chadha-and-co-noida-746970) |
-| **WNS** | Assistant Manager - Risk Mgt (CA Freshers or MBA/Bcom Relevant Exp) GURGAON | Gurugram | Direct portal | Dec 3 | [Apply →](https://tivrin.com/jobs/assistant-manager-risk-mgt-ca-freshers-or-mba-bcom-relevant-exp-gurgaon-wns-gurugram-744309) |
-| **Glean** | Accounting Apprentice (4PM to 1AM IST Shift) | Bengaluru | Direct portal | Dec 3 | [Apply →](https://tivrin.com/jobs/accounting-apprentice-4pm-to-1am-ist-shift-glean-bengaluru-744273) |
-| **Maersk GSC (India) P.L.** | Senior Accounting Specialist, ATR | Pune | Direct portal | Dec 3 | [Apply →](https://tivrin.com/jobs/senior-accounting-specialist-atr-maersk-gsc-india-p-l-pune-748313) |
+| **TransUnion** | Sr. Manager - Accounting | Mumbai | Direct portal | Dec 3 | [Apply →](https://tivrin.com/jobs/sr-manager-accounting-transunion-mumbai-757872) |
+| **TransUnion** | Senior Accountant - Accounting / R2R | Pune | Direct portal | Dec 3 | [Apply →](https://tivrin.com/jobs/senior-accountant-accounting-r2r-transunion-pune-757871) |
 | **Worley** | Tax Accountant | Navi Mumbai | Direct portal | Dec 3 | [Apply →](https://tivrin.com/jobs/tax-accountant-worley-navi-mumbai-747177) |
-| **Eightfold** | Sr. Revenue Accountant (Shift: 3 PM IST onwards) | Bengaluru, Noida | Hybrid | Dec 3 | [Apply →](https://tivrin.com/jobs/sr-revenue-accountant-shift-3-pm-ist-onwards-eightfold-bengaluru-744253) |
-| **Careers @ MUFG Pension & Market Services** | Accounts Payable Associate | Mumbai | Direct portal | Dec 3 | [Apply →](https://tivrin.com/jobs/accounts-payable-associate-careers-mufg-pension-and-market-services-india-743878) |
 | **PowerPod** | Accounts Executive (CA Inter) | Bangalore | Direct portal | Dec 3 | [Apply →](https://tivrin.com/jobs/accounts-executive-ca-inter-powerpod-bangalore-746413) |
-| **KPMG Global Services** | Manager_Resource Manangement_US Tax | Bengaluru, Gurugram | Direct portal | Dec 3 | [Apply →](https://tivrin.com/jobs/manager-resource-manangement-us-tax-kpmg-global-services-bengaluru-748244) |
-| **Capgemini** | Associate Accounts Payable Expert | Kolkata | Direct portal | Dec 3 | [Apply →](https://tivrin.com/jobs/associate-accounts-payable-expert-capgemini-kolkata-743679) |
-| **Yext** | Manager, Operational Audit | Hyderabad | Direct portal | Dec 3 | [Apply →](https://tivrin.com/jobs/manager-operational-audit-yext-hyderabad-751438) |
-| **Weekday AI** | Head Credit Administration | Mumbai, Thane | Direct portal | Dec 3 | [Apply →](https://tivrin.com/jobs/head-credit-administration-weekday-ai-mumbai-749844) |
-| **Paytm** | Manager – Financial Reporting & Related Party Governance | Noida | Direct portal | Dec 3 | [Apply →](https://tivrin.com/jobs/manager-financial-reporting-and-related-party-governance-paytm-noida-749297) |
-| **Cvent** | AM/ Manager, Internal Audit | Gurugram | Direct portal | Dec 2 | [Apply →](https://tivrin.com/jobs/am-manager-internal-audit-cvent-gurugram-740533) |
+| **CSC** | CA Fresher - Fund Accounting - Bangalore | Bengaluru | Direct portal | Dec 3 | [Apply →](https://tivrin.com/jobs/ca-fresher-fund-accounting-bangalore-csc-bengaluru-756069) |
+| **WNS** | Assistant Manager - Risk Mgt (CA Freshers or MBA/Bcom Relevant Exp) GURGAON | Gurugram | Direct portal | Dec 3 | [Apply →](https://tivrin.com/jobs/assistant-manager-risk-mgt-ca-freshers-or-mba-bcom-relevant-exp-gurgaon-wns-gurugram-744309) |
 | **C3 India Delivery Centre** | Federal Tax Consulting Services Associate | Hyderabad | Direct portal | Dec 3 | [Apply →](https://tivrin.com/jobs/federal-tax-consulting-services-associate-c3-india-delivery-centre-hyderabad-742731) |
-| **C3 India Delivery Centre** | Tax Services Associate - Corporate | Hyderabad | Direct portal | Dec 3 | [Apply →](https://tivrin.com/jobs/tax-services-associate-corporate-c3-india-delivery-centre-hyderabad-742729) |
-| **Palo Alto Networks (India)** | Senior Tax Analyst | Bengaluru | Direct portal | Dec 2 | [Apply →](https://tivrin.com/jobs/senior-tax-analyst-palo-alto-networks-india-bengaluru-748924) |
-| **T R Chadha & Co** | Direct Tax – Senior Associate – Req 572 – Gurgaon Location | Gurugram | Direct portal | Dec 2 | [Apply →](https://tivrin.com/jobs/direct-tax-senior-associate-req-572-gurgaon-location-t-r-chadha-and-co-gurugram-746972) |
-| **SKF** | Accountant O2C | Pune | Direct portal | Dec 2 | [Apply →](https://tivrin.com/jobs/accountant-o2c-skf-pune-739258) |
-| **Zeeco** | Management Trainee - Chartered Accountant (Manufacturing / Oil and Gas) | Mumbai | Direct portal | Dec 2 | [Apply →](https://tivrin.com/jobs/management-trainee-chartered-accountant-manufacturing-oil-and-gas-zeeco-mumbai-737870) |
-| **KPMG Global Services** | Senior -Managed Services F&A- Accounts Payable | Bengaluru | Direct portal | Dec 2 | [Apply →](https://tivrin.com/jobs/senior-managed-services-fanda-accounts-payable-kpmg-global-services-bengaluru-741587) |
-| **The Economist Group** | Group Business Accountant | Gurugram | Direct portal | Dec 2 | [Apply →](https://tivrin.com/jobs/group-business-accountant-the-economist-group-gurugram-748179) |
-| **State Street** | Middle Office Reconciliation Onboarding - Senior Associate | Hyderabad | Direct portal | Dec 2 | [Apply →](https://tivrin.com/jobs/middle-office-reconciliation-onboarding-senior-associate-state-street-hyderabad-738225) |
-| **Bajaj Finance** | Deputy Manager - Management Accounting | Pune | Direct portal | Dec 2 | [Apply →](https://tivrin.com/jobs/deputy-manager-management-accounting-bajaj-finance-pune-743582) |
-| **Kinaxis** | Accounting Analyst - IND | Chennai | Direct portal | Dec 3 | [Apply →](https://tivrin.com/jobs/accounting-analyst-ind-kinaxis-chennai-742538) |
-| **Veradigm** | Associate Manager Accounting | Pune | Hybrid | Dec 3 | [Apply →](https://tivrin.com/jobs/associate-manager-accounting-veradigm-pune-741682) |
 | **BPM** | Senior Manager - Tax (Flowthrough) | Bengaluru | Direct portal | Dec 2 | [Apply →](https://tivrin.com/jobs/senior-manager-tax-flowthrough-bpm-bengaluru-741221) |
-| **HSBC** | CA Industrial Trainee (12 Months) | Mumbai | Direct portal | Dec 2 | [Apply →](https://tivrin.com/jobs/ca-industrial-trainee-12-months-hsbc-mumbai-747116) |
-| **Etraveli Group** | Associate Reconciliation | Mumbai | Direct portal | Dec 2 | [Apply →](https://tivrin.com/jobs/associate-reconciliation-etraveli-group-mumbai-741251) |
-| **Infoblox Careers** | Senior Revenue Accountant | Bengaluru | Direct portal | Dec 2 | [Apply →](https://tivrin.com/jobs/senior-revenue-accountant-infoblox-careers-bengaluru-742659) |
-| **Mashreq Careers** | Manager-Funds Transfer Pricing, TGM Finance | Bengaluru | Direct portal | Dec 2 | [Apply →](https://tivrin.com/jobs/manager-funds-transfer-pricing-tgm-finance-mashreq-careers-bengaluru-742615) |
-| **INCRC ABB Global Industries and Services** | Accounting and reporting analysist | Bengaluru | Direct portal | Dec 2 | [Apply →](https://tivrin.com/jobs/accounting-and-reporting-analysist-incrc-abb-global-industries-and-services-bengaluru-736550) |
-| **INCRC ABB Global Industries and Services** | Subject Matter Expert - General Accounting | Bengaluru | Direct portal | Dec 2 | [Apply →](https://tivrin.com/jobs/subject-matter-expert-general-accounting-incrc-abb-global-industries-and-services-bengaluru-736547) |
-| **CSC** | Senior Fund Accountant | Bengaluru | Hybrid | Dec 2 | [Apply →](https://tivrin.com/jobs/senior-fund-accountant-csc-bengaluru-741790) |
-| **CSC** | Fund Accountant | Bengaluru | Hybrid | Dec 2 | [Apply →](https://tivrin.com/jobs/fund-accountant-csc-bengaluru-741788) |
-| **BPM** | Fund Accounting Senior- Senor Bookkeeper | Bengaluru | Direct portal | Dec 1 | [Apply →](https://tivrin.com/jobs/fund-accounting-senior-senor-bookkeeper-bpm-bengaluru-741220) |
-| **Swiss Re** | Tax Analyst II | Bengaluru | Direct portal | Dec 1 | [Apply →](https://tivrin.com/jobs/tax-analyst-ii-swiss-re-bengaluru-740565) |
-| **eBay** | Accounting Supervisor | Bengaluru | Direct portal | Dec 1 | [Apply →](https://tivrin.com/jobs/accounting-supervisor-ebay-bengaluru-733763) |
-| **Mastercard** | Manager, Accounting | Pune | Direct portal | Dec 1 | [Apply →](https://tivrin.com/jobs/manager-accounting-mastercard-pune-738206) |
-| **Philips** | Senior Manager Technical Accounting | Chennai | Direct portal | Dec 1 | [Apply →](https://tivrin.com/jobs/senior-manager-technical-accounting-philips-chennai-738116) |
-| **Warner Bros. Discovery** | Associate Director, Revenue Accounting | Hyderabad | Direct portal | Nov 30 | [Apply →](https://tivrin.com/jobs/associate-director-revenue-accounting-warner-bros-discovery-hyderabad-733538) |
-| **Kaufman Rossin** | International Tax Senior | Bengaluru | Direct portal | Nov 30 | [Apply →](https://tivrin.com/jobs/international-tax-senior-kaufman-rossin-bengaluru-731343) |
 
 <p align="right"><a href="#global-finance-audit-fpa-ca--consulting-jobs-2026">↑ Back to top</a></p>
 
@@ -320,61 +318,61 @@ claude mcp add --transport http tivrin-public https://tivrin.com/mcp/public
 
 | Company | Role | Location | Pay / Mode | Posted | Apply |
 | :--- | :--- | :--- | :--- | :---: | :---: |
-| **AHEAD** | Principal Consultant - Advisory (Strategic and Transformation) | Remote | Remote | Dec 3 | [Apply →](https://tivrin.com/jobs/principal-consultant-advisory-strategic-and-transformation-ahead-gurugram-749541) |
-| **Xoriant** | Zendesk Implementation Consultant | Remote | Remote | Dec 2 | [Apply →](https://tivrin.com/jobs/zendesk-implementation-consultant-xoriant-bengaluru-740972) |
-| **Lumen Technologies** | SR PROJECT MGMT CONSULTANT II-INDIA | Remote | Remote | Dec 2 | [Apply →](https://tivrin.com/jobs/sr-project-mgmt-consultant-ii-india-lumen-technologies-india-747927) |
-| **BrowserStack Software** | Lead - Strategy & Operations | Remote | Remote | Dec 1 | [Apply →](https://tivrin.com/jobs/lead-strategy-and-operations-browserstack-software-mumbai-741379) |
-| **Cloudflare** | Principal, Strategy | Amber | Hybrid | Dec 3 | [Apply →](https://tivrin.com/jobs/principal-strategy-cloudflare-amber-744345) |
+| **Telecom Regulatory Authority of India (TRAI)** | Engagement of Consultant (Retired from Government Service) on Contract… | Delhi | ₹8k a month | Dec 5 | [Apply →](https://tivrin.com/jobs/engagement-of-consultant-retired-from-government-service-on-contract-basis-in-trai-hq-new-delhi-telecom-regulatory-authority-of-india-trai-delhi-770659) |
+| **Jellyfish** | Creative Strategy & Optimisation Manager | Remote | Remote | Dec 4 | [Apply →](https://tivrin.com/jobs/creative-strategy-and-optimisation-manager-jellyfish-mumbai-765231) |
+| **Roche** | Senior Data Strategy & Acquisition Analyst | Hyderabad, Chennai | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/senior-data-strategy-and-acquisition-analyst-roche-hyderabad-769588) |
+| **MSD** | Specialist - Brand Strategy Analytics (BSA) | Hyderabad, Pune | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/specialist-brand-strategy-analytics-bsa-msd-hyderabad-763868) |
+| **Sattva Consulting** | Engagement Manager - CSR Advisory (Mumbai) | Mumbai | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/engagement-manager-csr-advisory-mumbai-sattva-consulting-mumbai-769771) |
+| **IBM** | Business Transformation Consultant-Procurement | Bengaluru | Hybrid | Dec 4 | [Apply →](https://tivrin.com/jobs/business-transformation-consultant-procurement-ibm-bengaluru-769702) |
+| **IBM** | Business Transformation Consultant-Asset Management | Pune | Hybrid | Dec 4 | [Apply →](https://tivrin.com/jobs/business-transformation-consultant-asset-management-ibm-pune-769696) |
+| **Apollo Hospitals** | Associate - Consultant | Lucknow | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/associate-consultant-apollo-hospitals-lucknow-768936) |
+| **Genpact** | Consultant, Enterprise Data Advisory 4A | Chennai | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/consultant-enterprise-data-advisory-4a-genpact-chennai-768342) |
+| **AstraZeneca** | Lead Consultant - Veeva Vault (RIM & QMS) Senior Configuration Engineer | Chennai | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/lead-consultant-veeva-vault-rim-and-qms-senior-configuration-engineer-astrazeneca-chennai-764662) |
+| **Carl Zeiss India (Bangalore)** | Material Master Data Consultant | Bengaluru | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/material-master-data-consultant-carl-zeiss-india-bangalore-bengaluru-764113) |
+| **Dassault Systemes** | INDUSTRY PROCESS CONSULTANT SIMULIA | Pune | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/industry-process-consultant-simulia-dassault-systemes-pune-763717) |
+| **PricewaterhouseCoopers Services** | IN-Manager_SAP PPQM _Enterprise Apps-SAP_ Advisory _Mumbai | Mumbai | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/in-manager-sap-ppqm-enterprise-apps-sap-advisory-mumbai-pricewaterhousecoopers-services-mumbai-768803) |
+| **PricewaterhouseCoopers Services** | IN_Associate_SAP CPI_Enterprise Apps-SAP_ Advisory _Chennai | Chennai | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/in-associate-sap-cpi-enterprise-apps-sap-advisory-chennai-pricewaterhousecoopers-services-chennai-768802) |
+| **PricewaterhouseCoopers Services** | IN_Manager_ SAP MM_Enterprise Apps-SAP_ Advisory _Bangalore | Bengaluru | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/in-manager-sap-mm-enterprise-apps-sap-advisory-bangalore-pricewaterhousecoopers-services-bengaluru-768800) |
+| **Genpact** | Associate Director - Industry Advisory 3 | Bengaluru | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/associate-director-industry-advisory-3-genpact-bengaluru-768345) |
+| **PWC** | IN-Manager_SAP PPQM _Enterprise Apps-SAP_ Advisory _Mumbai | Mumbai | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/in-manager-sap-ppqm-enterprise-apps-sap-advisory-mumbai-pwc-mumbai-766496) |
+| **PWC** | IN_Associate_SAP CPI_Enterprise Apps-SAP_ Advisory _Chennai | Chennai | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/in-associate-sap-cpi-enterprise-apps-sap-advisory-chennai-pwc-chennai-766495) |
+| **PWC** | IN_Manager_ SAP MM_Enterprise Apps-SAP_ Advisory _Bangalore | Bengaluru | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/in-manager-sap-mm-enterprise-apps-sap-advisory-bangalore-pwc-bengaluru-766493) |
+| **Fortis Career** | Associate Consultant Neuro And Spine Surgery | Noida | Direct portal | Dec 5 | [Apply →](https://tivrin.com/jobs/associate-consultant-neuro-and-spine-surgery-fortis-career-noida-772799) |
+| **Fortis Career** | Attending Consultant Critical Care | Mumbai | Direct portal | Dec 5 | [Apply →](https://tivrin.com/jobs/attending-consultant-critical-care-fortis-career-mumbai-772800) |
+| **Jones Lang LaSalle Building Operations** | Senior Analyst - Research & Consulting (India) | Gurugram | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/senior-analyst-research-and-consulting-india-jones-lang-lasalle-building-operations-gurugram-770494) |
+| **OpenText** | Consultant | Bengaluru | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/consultant-opentext-bengaluru-770059) |
+| **Zensar Technologies** | Enterprise SaaS - MSD - CE/CRM - Functional Consultant | Pune | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/enterprise-saas-msd-ce-crm-functional-consultant-zensar-technologies-pune-769819) |
+| **Apollo Hospitals** | Senior Consultant - Paediatrics | Lucknow | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/senior-consultant-paediatrics-apollo-hospitals-lucknow-768934) |
+| **Jiostar** | Assistant Manager - Entertainment Client Strategy and Solutions, Digital | Mumbai | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/assistant-manager-entertainment-client-strategy-and-solutions-digital-jiostar-mumbai-758424) |
+| **Pfizer** | Associate Manager I – Reg CMC Strategy | Mumbai | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/associate-manager-i-reg-cmc-strategy-pfizer-mumbai-754686) |
+| **Jones Lang LaSalle Building Operations** | Director, Office Leasing Advisory | Bengaluru | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/director-office-leasing-advisory-jones-lang-lasalle-building-operations-bengaluru-758789) |
+| **Orange Business** | Technical Consultant | Navi Mumbai | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/technical-consultant-orange-business-navi-mumbai-756881) |
+| **Orange Business** | Senior Technical Consultant | Navi Mumbai | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/senior-technical-consultant-orange-business-navi-mumbai-756878) |
+| **KPMG Global Services** | Associate Consultant - FDD | Gurugram | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/associate-consultant-fdd-kpmg-global-services-gurugram-755880) |
 | **UnitedHealth Group (Optum)** | Technical Project Consultant | Hyderabad | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/technical-project-consultant-unitedhealth-group-optum-hyderabad-750067) |
-| **Genpact** | Managing Consultant - Enterprise Risk Advisory 4D | Gurugram | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/managing-consultant-enterprise-risk-advisory-4d-genpact-gurugram-749599) |
-| **Eurofins** | Data Automation Consultant | Bengaluru | Hybrid | Dec 3 | [Apply →](https://tivrin.com/jobs/data-automation-consultant-eurofins-bengaluru-748053) |
-| **Eurofins** | RPA Consultant | Bengaluru | Hybrid | Dec 3 | [Apply →](https://tivrin.com/jobs/rpa-consultant-eurofins-bengaluru-748052) |
-| **Encore Capital Group** | Consultant | Gurugram | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/consultant-encore-capital-group-india-749276) |
-| **UKG** | Assoc Mgr. Professional Services Consulting | Pune | Direct portal | Dec 3 | [Apply →](https://tivrin.com/jobs/assoc-mgr-professional-services-consulting-ukg-pune-747391) |
-| **Narayana Health** | Consultant | Gurugram | Direct portal | Dec 3 | [Apply →](https://tivrin.com/jobs/consultant-narayana-health-gurugram-743751) |
+| **Ms** | Assoc, Professional, P2, Change, Analytics & Strategy: Job Level - Associate | Mumbai | Direct portal | Dec 3 | [Apply →](https://tivrin.com/jobs/assoc-professional-p2-change-analytics-and-strategy-job-level-associate-ms-mumbai-759701) |
+| **Marsh McLennan** | Associate - Talent Strategy Consulting | Bengaluru | Hybrid | Dec 3 | [Apply →](https://tivrin.com/jobs/associate-talent-strategy-consulting-marsh-mclennan-bengaluru-757736) |
+| **Sanofi** | RDDO Data Capability and Strategy Lead | Hyderabad | Direct portal | Dec 3 | [Apply →](https://tivrin.com/jobs/rddo-data-capability-and-strategy-lead-sanofi-hyderabad-757576) |
+| **DHL Group** | Senior Manager – Workforce Strategy & Deployment | Mumbai | Direct portal | Dec 3 | [Apply →](https://tivrin.com/jobs/senior-manager-workforce-strategy-and-deployment-dhl-group-mumbai-756187) |
+| **Cloudflare** | Principal, Strategy | Amber | Hybrid | Dec 3 | [Apply →](https://tivrin.com/jobs/principal-strategy-cloudflare-amber-744345) |
+| **Invesco** | Head of Strategy | Hyderabad | Direct portal | Dec 3 | [Apply →](https://tivrin.com/jobs/head-of-strategy-invesco-hyderabad-754086) |
+| **Synchrony** | VP, Authorization Strategy and Programs (L13) | Hyderabad | Direct portal | Dec 3 | [Apply →](https://tivrin.com/jobs/vp-authorization-strategy-and-programs-l13-synchrony-hyderabad-751567) |
 | **3P Consultants** | Head – Digital Transformation and Strategy (GM level) | Mumbai | Direct portal | Dec 3 | [Apply →](https://tivrin.com/jobs/head-digital-transformation-and-strategy-gm-level-3p-consultants-mumbai-742834) |
 | **Customized Energy Solutions** | Director – Member Engagement & Strategy | Delhi | Direct portal | Dec 3 | [Apply →](https://tivrin.com/jobs/director-member-engagement-and-strategy-customized-energy-solutions-delhi-749517) |
 | **Lokal App** | Business Strategy Intern ( Gyan TV ) | Bengaluru | Direct portal | Dec 2 | [Apply →](https://tivrin.com/jobs/business-strategy-intern-gyan-tv-lokal-app-bengaluru-741390) |
-| **Cisco** | Strategy & Planning Analyst | Bengaluru | Direct portal | Dec 2 | [Apply →](https://tivrin.com/jobs/strategy-and-planning-analyst-cisco-bengaluru-738377) |
-| **Bosch Group** | Strategy Lead | Bengaluru | Direct portal | Dec 2 | [Apply →](https://tivrin.com/jobs/strategy-lead-bosch-group-bengaluru-744202) |
-| **ACI Worldwide Job Opportunities** | Technical Consultant | Mumbai | Direct portal | Dec 3 | [Apply →](https://tivrin.com/jobs/technical-consultant-aci-worldwide-job-opportunities-mumbai-742469) |
-| **Centric Software Technologies** | Business Consultant | Bengaluru, Mumbai | Direct portal | Dec 3 | [Apply →](https://tivrin.com/jobs/business-consultant-centric-software-technologies-bengaluru-750012) |
-| **Oracle** | Principal Consultant - Project Management | Bengaluru | Direct portal | Dec 2 | [Apply →](https://tivrin.com/jobs/principal-consultant-project-management-oracle-bengaluru-741004) |
-| **Oracle** | Principal Consultant - Fusion Financials | Bengaluru | Direct portal | Dec 2 | [Apply →](https://tivrin.com/jobs/principal-consultant-fusion-financials-oracle-bengaluru-741001) |
-| **EXL** | Consultant \|\| ,Rate Filling | Gurugram | Direct portal | Dec 2 | [Apply →](https://tivrin.com/jobs/consultant-rate-filling-exl-gurugram-740250) |
-| **Lumen Technologies** | SR APPLICATIONS DEV CONSULTANT I-INDIA | Bengaluru | Direct portal | Dec 2 | [Apply →](https://tivrin.com/jobs/sr-applications-dev-consultant-i-india-lumen-technologies-bengaluru-747928) |
+| **Cisco** | Strategy & Planning Analyst | Bengaluru | Direct portal | Dec 2 | [Apply →](https://tivrin.com/jobs/strategy-and-planning-analyst-cisco-bengaluru-766924) |
+| **Veradigm** | Associate Support Consultant | Pune | Direct portal | Dec 3 | [Apply →](https://tivrin.com/jobs/associate-support-consultant-veradigm-pune-756218) |
+| **Apps Associates Careers** | ODI Consultant | Hyderabad | Direct portal | Dec 3 | [Apply →](https://tivrin.com/jobs/odi-consultant-apps-associates-careers-hyderabad-755802) |
+| **AXA Global Business Services** | Associate Consultant | Bengaluru | Direct portal | Dec 3 | [Apply →](https://tivrin.com/jobs/associate-consultant-axa-global-business-services-bengaluru-752812) |
 | **Oracle** | Senior Associate Delivery Consultant | Bengaluru | Direct portal | Dec 2 | [Apply →](https://tivrin.com/jobs/senior-associate-delivery-consultant-oracle-bengaluru-740998) |
 | **Basis Cloud Solutions** | Associate Consultant | Chennai | Direct portal | Dec 2 | [Apply →](https://tivrin.com/jobs/associate-consultant-basis-cloud-solutions-chennai-740292) |
-| **Tenneco** | Manager- Strategy Transformation | Gurugram | Direct portal | Dec 1 | [Apply →](https://tivrin.com/jobs/manager-strategy-transformation-tenneco-gurugram-741589) |
-| **2070Health** | Engagement Manager - Healthcare Strategy & Commercial Due Diligence | Bengaluru, Hyderabad | Direct portal | Dec 1 | [Apply →](https://tivrin.com/jobs/engagement-manager-healthcare-strategy-and-commercial-due-diligence-2070health-bengaluru-741312) |
-| **Uber** | Program Leader, Strategy & Transformation - Field Ops | Hyderabad, Bengaluru | Direct portal | Dec 1 | [Apply →](https://tivrin.com/jobs/program-leader-strategy-and-transformation-field-ops-uber-hyderabad-735516) |
-| **HSBC** | Lead - Data and Product Strategy | Bengaluru | Direct portal | Dec 1 | [Apply →](https://tivrin.com/jobs/lead-data-and-product-strategy-hsbc-bengaluru-735359) |
-| **Quest Global** | Controls - AI Strategy & Architecture | Bengaluru | Direct portal | Dec 1 | [Apply →](https://tivrin.com/jobs/controls-ai-strategy-and-architecture-quest-global-bengaluru-740142) |
-| **Iaziqy** | Program Leader, Strategy & Transformation - Field Ops | Hyderabad, Bengaluru | Direct portal | Dec 1 | [Apply →](https://tivrin.com/jobs/program-leader-strategy-and-transformation-field-ops-iaziqy-hyderabad-734103) |
-| **GE HealthCare** | Pricing Strategy Leader, Ultrasound | Mumbai | Direct portal | Dec 1 | [Apply →](https://tivrin.com/jobs/pricing-strategy-leader-ultrasound-ge-healthcare-mumbai-739761) |
-| **InMobi** | Lead – Audience Strategy & Planning (Programmatic) | Bengaluru | Direct portal | Dec 1 | [Apply →](https://tivrin.com/jobs/lead-audience-strategy-and-planning-programmatic-inmobi-bengaluru-732601) |
-| **DHL Group** | Assistant Manager – Product Strategy, HQC | Mumbai | Direct portal | Dec 1 | [Apply →](https://tivrin.com/jobs/assistant-manager-product-strategy-hqc-dhl-group-mumbai-732186) |
-| **Google** | Strategy and Insights Manager | Gurugram, Mumbai | Direct portal | Dec 1 | [Apply →](https://tivrin.com/jobs/strategy-and-insights-manager-google-gurugram-731362) |
-| **xponentiate** | Engagement Manager - Healthcare Strategy & Commercial Due Diligence | Bengaluru, Hyderabad | Direct portal | Dec 1 | [Apply →](https://tivrin.com/jobs/engagement-manager-healthcare-strategy-and-commercial-due-diligence-xponentiate-bengaluru-731313) |
-| **Deloitte India** | T&T - OIDS - Fintech Expert - Consultant - Delhi | Delhi | Direct portal | Dec 2 | [Apply →](https://tivrin.com/jobs/tandt-oids-fintech-expert-consultant-delhi-deloitte-india-delhi-737274) |
-| **Providence India** | Principal Consultant | Hyderabad | Direct portal | Dec 2 | [Apply →](https://tivrin.com/jobs/principal-consultant-providence-india-hyderabad-741897) |
-| **Orange Business** | Technical Consultant | Navi Mumbai | Direct portal | Dec 2 | [Apply →](https://tivrin.com/jobs/technical-consultant-orange-business-navi-mumbai-736447) |
-| **PricewaterhouseCoopers Services** | IN-Associate-CRM Technical-GCC-Advisory-Hyderabad | Hyderabad | Direct portal | Dec 2 | [Apply →](https://tivrin.com/jobs/in-associate-crm-technical-gcc-advisory-hyderabad-pricewaterhousecoopers-services-hyderabad-737202) |
-| **PricewaterhouseCoopers Services** | IN-Senior Associate- D365 F&O Technical-GCC-Advisory-Hyderabad | Hyderabad | Direct portal | Dec 2 | [Apply →](https://tivrin.com/jobs/in-senior-associate-d365-fando-technical-gcc-advisory-hyderabad-pricewaterhousecoopers-services-hyderabad-737201) |
-| **PricewaterhouseCoopers Services** | IN-Sr Associate_SAP PPDS_Enterprise Apps-SAP_ Advisory _Pune | Pune | Direct portal | Dec 2 | [Apply →](https://tivrin.com/jobs/in-sr-associate-sap-ppds-enterprise-apps-sap-advisory-pune-pricewaterhousecoopers-services-pune-737195) |
+| **Northern Trust** | Associate Consultant, Learning Data | Pune | Direct portal | Dec 2 | [Apply →](https://tivrin.com/jobs/associate-consultant-learning-data-northern-trust-pune-762337) |
+| **Marsh McLennan** | Associate Director – Talent Strategy Consulting | Gurugram | Hybrid | Dec 2 | [Apply →](https://tivrin.com/jobs/associate-director-talent-strategy-consulting-marsh-mclennan-gurugram-760958) |
 | **Euromonitor** | Associate Consultant | Bengaluru | Direct portal | Dec 1 | [Apply →](https://tivrin.com/jobs/associate-consultant-euromonitor-bengaluru-740217) |
 | **KPMG Delivery Network** | Associate Consultant - Power Platform | Bengaluru | Direct portal | Dec 1 | [Apply →](https://tivrin.com/jobs/associate-consultant-power-platform-kpmg-delivery-network-bengaluru-732262) |
-| **KPMG Delivery Network** | Associate Consultant- KDNI | Gurugram | Direct portal | Dec 1 | [Apply →](https://tivrin.com/jobs/associate-consultant-kdni-kpmg-delivery-network-gurugram-732260) |
-| **Apollo Hospitals** | Associate Consultant - CTVS | Rourkela | Direct portal | Dec 1 | [Apply →](https://tivrin.com/jobs/associate-consultant-ctvs-apollo-hospitals-rourkela-737761) |
-| **Yash Technologies** | Associate Lead Consultant - IT Service Management (ITSM) Job | Pune | Direct portal | Nov 30 | [Apply →](https://tivrin.com/jobs/associate-lead-consultant-it-service-management-itsm-job-yash-technologies-pune-733325) |
-| **Fortis Career** | Associate Consultant Obstetrics & Gynaecology | Delhi | Direct portal | Nov 28 | [Apply →](https://tivrin.com/jobs/associate-consultant-obstetrics-and-gynaecology-fortis-career-delhi-718968) |
-| **Narayana Health** | Associate Consultant | Ahmedabad | Direct portal | Nov 27 | [Apply →](https://tivrin.com/jobs/associate-consultant-narayana-health-ahmedabad-711999) |
-| **Qualcomm** | Associate Director, GCC Strategy & Operations | Bengaluru | Direct portal | Nov 27 | [Apply →](https://tivrin.com/jobs/associate-director-gcc-strategy-and-operations-qualcomm-bengaluru-697239) |
-| **Nagarro** | Associate Staff Consultant | Gurugram | Direct portal | Nov 27 | [Apply →](https://tivrin.com/jobs/associate-staff-consultant-nagarro-gurugram-696151) |
-| **Apps Associates Careers** | BIA - OIC - Senior Consultant - 5 to 6 years | Hyderabad | Direct portal | Nov 27 | [Apply →](https://tivrin.com/jobs/bia-oic-senior-consultant-5-to-6-years-apps-associates-careers-hyderabad-695137) |
-| **Yash Technologies** | Associate Consultant - Resource Management Job | Hyderabad | Direct portal | Nov 26 | [Apply →](https://tivrin.com/jobs/associate-consultant-resource-management-job-yash-technologies-hyderabad-686988) |
-| **Marsh McLennan** | OLIVER WYMAN - CORE CONSULTING GROUP - ASSOCIATE CONSULTANT - ST. STEPHEN'S | Gurugram, Mumbai | Direct portal | Nov 25 | [Apply →](https://tivrin.com/jobs/oliver-wyman-core-consulting-group-associate-consultant-st-stephen-s-marsh-mclennan-gurugram-685395) |
-| **Marsh McLennan** | OLIVER WYMAN - CORE CONSULTING GROUP - ASSOCIATE CONSULTANT - IIT DELHI | Gurugram, Mumbai | Direct portal | Nov 25 | [Apply →](https://tivrin.com/jobs/oliver-wyman-core-consulting-group-associate-consultant-iit-delhi-marsh-mclennan-gurugram-685394) |
+| **PricewaterhouseCoopers Service Delivery Center (Bangalore)** | Pricing Technology Functional Consultant-Senior Associate-Bangalore | Bengaluru | Direct portal | Nov 30 | [Apply →](https://tivrin.com/jobs/pricing-technology-functional-consultant-senior-associate-bangalore-pricewaterhousecoopers-service-delivery-center-bangalore-bengaluru-766733) |
+| **Northern Trust** | Associate Consultant, Sec Fin | Bengaluru | Direct portal | Nov 30 | [Apply →](https://tivrin.com/jobs/associate-consultant-sec-fin-northern-trust-bengaluru-762356) |
+| **Northern Trust** | Associate Consultant, Trade and Transaction Reporting | Bengaluru | Direct portal | Nov 30 | [Apply →](https://tivrin.com/jobs/associate-consultant-trade-and-transaction-reporting-northern-trust-bengaluru-762355) |
 
 <p align="right"><a href="#global-finance-audit-fpa-ca--consulting-jobs-2026">↑ Back to top</a></p>
 
