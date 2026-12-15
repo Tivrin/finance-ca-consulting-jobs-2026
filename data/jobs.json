@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T22:03:00.706Z",
+  "updated_at": "2026-12-15T02:24:18.433Z",
   "source": "https://tivrin.com/mcp/public",
   "total_jobs": 263,
   "categories": [
@@ -8,6 +8,21 @@
       "title": "Global Remote, US, UK & UAE/GCC — Finance & Consulting",
       "count": 55,
       "jobs": [
+        {
+          "job_id": 1743457,
+          "employer": "AGE Solutions",
+          "title": "Enterprise Portfolio Management Lead",
+          "country": "US",
+          "location": "Washington, USA",
+          "work_mode": "On-site",
+          "remote_scope": "onsite",
+          "visa_sponsored": false,
+          "pay": "$150k/yr",
+          "details": "$150k/yr",
+          "posted_on": "2026-12-14",
+          "posted_short": "Dec 14",
+          "url": "https://tivrin.com/jobs/enterprise-portfolio-management-lead-age-solutions-washington-1743457"
+        },
         {
           "job_id": 1187501,
           "employer": "ŌURA",
@@ -37,6 +52,36 @@
           "posted_on": "2026-12-11",
           "posted_short": "Dec 11",
           "url": "https://tivrin.com/jobs/healthcare-strategic-advisory-services-leader-international-region-f-m-d-ge-healthcare-remote-w2-1279174"
+        },
+        {
+          "job_id": 1750000,
+          "employer": "Dbank/F8.004",
+          "title": "Cloud & AI Risk Lead",
+          "country": "US",
+          "location": "Remote, USA",
+          "work_mode": "Remote",
+          "remote_scope": "remote_country",
+          "visa_sponsored": false,
+          "pay": null,
+          "details": "Remote",
+          "posted_on": "2026-12-14",
+          "posted_short": "Dec 14",
+          "url": "https://tivrin.com/jobs/cloud-and-ai-risk-lead-dbank-f8-004-remote-1750000"
+        },
+        {
+          "job_id": 1749151,
+          "employer": "Capslock/59.001",
+          "title": "Director of Finance (Investment Office)",
+          "country": "REMOTE",
+          "location": "Remote, Worldwide",
+          "work_mode": "Remote",
+          "remote_scope": "remote_region",
+          "visa_sponsored": false,
+          "pay": null,
+          "details": "Remote",
+          "posted_on": "2026-12-14",
+          "posted_short": "Dec 14",
+          "url": "https://tivrin.com/jobs/director-of-finance-investment-office-capslock-59-001-remote-1749151"
         },
         {
           "job_id": 955298,
@@ -69,19 +114,64 @@
           "url": "https://tivrin.com/jobs/finance-manager-rwazi-remote-1422406"
         },
         {
-          "job_id": 1484450,
-          "employer": "The Browser Company",
-          "title": "Finance & Operations",
-          "country": "REMOTE",
-          "location": "Remote, Worldwide",
-          "work_mode": "Remote",
-          "remote_scope": "remote_region",
-          "visa_sponsored": false,
-          "pay": "$180k–$245k/yr",
-          "details": "Remote · $180k–$245k/yr",
-          "posted_on": "2026-12-04",
-          "posted_short": "Dec 4",
-          "url": "https://tivrin.com/jobs/finance-and-operations-the-browser-company-remote-1484450"
+          "job_id": 1707587,
+          "employer": "Qiddiya Investment Company",
+          "title": "Lead - Operational Risk Management",
+          "country": "SA",
+          "location": "Riyadh, KSA",
+          "work_mode": "On-site",
+          "remote_scope": "onsite",
+          "visa_sponsored": true,
+          "pay": null,
+          "details": "Visa",
+          "posted_on": "2026-12-13",
+          "posted_short": "Dec 13",
+          "url": "https://tivrin.com/jobs/lead-operational-risk-management-qiddiya-investment-company-riyadh-w4-1702183"
+        },
+        {
+          "job_id": 1707606,
+          "employer": "Qiddiya Investment Company 1",
+          "title": "Lead - Operational Risk Management",
+          "country": "SA",
+          "location": "Riyadh, KSA",
+          "work_mode": "On-site",
+          "remote_scope": "onsite",
+          "visa_sponsored": true,
+          "pay": null,
+          "details": "Visa",
+          "posted_on": "2026-12-13",
+          "posted_short": "Dec 13",
+          "url": "https://tivrin.com/jobs/lead-operational-risk-management-qiddiya-investment-company-1-riyadh-w4-1693442"
+        },
+        {
+          "job_id": 1707577,
+          "employer": "Qiddiya Investment Company",
+          "title": "Senior Manager - Motorsports Events and Assets Strategy",
+          "country": "SA",
+          "location": "Riyadh, KSA",
+          "work_mode": "On-site",
+          "remote_scope": "onsite",
+          "visa_sponsored": true,
+          "pay": null,
+          "details": "Visa",
+          "posted_on": "2026-12-13",
+          "posted_short": "Dec 13",
+          "url": "https://tivrin.com/jobs/senior-manager-motorsports-events-and-assets-strategy-qiddiya-investment-company-riyadh-w4-1702197"
+        },
+        {
+          "job_id": 1707605,
+          "employer": "Qiddiya Investment Company 1",
+          "title": "Senior Manager - Motorsports Events and Assets Strategy",
+          "country": "SA",
+          "location": "Riyadh, KSA",
+          "work_mode": "On-site",
+          "remote_scope": "onsite",
+          "visa_sponsored": true,
+          "pay": null,
+          "details": "Visa",
+          "posted_on": "2026-12-13",
+          "posted_short": "Dec 13",
+          "url": "https://tivrin.com/jobs/senior-manager-motorsports-events-and-assets-strategy-qiddiya-investment-company-1-riyadh-w4-1693443"
         },
         {
           "job_id": 1645249,
@@ -189,6 +279,21 @@
           "url": "https://tivrin.com/jobs/junior-accountant-green-china-arab-green-china-arab-dubai-w8-1527992"
         },
         {
+          "job_id": 1484450,
+          "employer": "The Browser Company",
+          "title": "Finance & Operations",
+          "country": "REMOTE",
+          "location": "Remote, Worldwide",
+          "work_mode": "Remote",
+          "remote_scope": "remote_region",
+          "visa_sponsored": false,
+          "pay": "$180k–$245k/yr",
+          "details": "Remote · $180k–$245k/yr",
+          "posted_on": "2026-12-04",
+          "posted_short": "Dec 4",
+          "url": "https://tivrin.com/jobs/finance-and-operations-the-browser-company-remote-1484450"
+        },
+        {
           "job_id": 1645396,
           "employer": "Hyatt",
           "title": "Operations Trainee - Finance",
@@ -205,7 +310,7 @@
         },
         {
           "job_id": 1645430,
-          "employer": "LILT (Production)",
+          "employer": "Checkout.Com",
           "title": "Senior Manager, Internal Audit",
           "country": "AE",
           "location": "Dubai, UAE",
@@ -429,6 +534,21 @@
           "url": "https://tivrin.com/jobs/night-income-auditor-radisson-hotel-group-riyadh-w8-1680788"
         },
         {
+          "job_id": 1749564,
+          "employer": "Northmarq",
+          "title": "Investment Analyst - Commercial Real Estate Finance",
+          "country": "US",
+          "location": "Houston, USA",
+          "work_mode": "On-site",
+          "remote_scope": "onsite",
+          "visa_sponsored": false,
+          "pay": null,
+          "details": "Direct portal",
+          "posted_on": "2026-12-14",
+          "posted_short": "Dec 14",
+          "url": "https://tivrin.com/jobs/investment-analyst-commercial-real-estate-finance-northmarq-houston-1749564"
+        },
+        {
           "job_id": 1283831,
           "employer": "Enlightenergy/99.006",
           "title": "Project Finance Manager – Europe",
@@ -564,21 +684,6 @@
           "url": "https://tivrin.com/jobs/transformation-portfolio-lead-risk-cbd-14-007-dubai-1298011"
         },
         {
-          "job_id": 1646032,
-          "employer": "Fisher HR",
-          "title": "VP – Growth & Business Strategy",
-          "country": "AE",
-          "location": "Dubai, UAE",
-          "work_mode": "On-site",
-          "remote_scope": "onsite",
-          "visa_sponsored": true,
-          "pay": null,
-          "details": "Visa",
-          "posted_on": "2026-12-10",
-          "posted_short": "Dec 10",
-          "url": "https://tivrin.com/jobs/vp-growth-and-business-strategy-fisher-hr-dubai-w0-2113666"
-        },
-        {
           "job_id": 1646909,
           "employer": "IHG Career",
           "title": "Cost Controller",
@@ -609,11 +714,26 @@
           "url": "https://tivrin.com/jobs/fpanda-director-hays-dhahran-w3-2231273"
         },
         {
-          "job_id": 1646986,
-          "employer": "Bechtel Corporation",
-          "title": "Risk Lead",
-          "country": "SA",
-          "location": "Riyadh, KSA",
+          "job_id": 1279225,
+          "employer": "Capslock/59.001",
+          "title": "Finance Director",
+          "country": "REMOTE",
+          "location": "Remote, Worldwide",
+          "work_mode": "Remote",
+          "remote_scope": "remote_region",
+          "visa_sponsored": false,
+          "pay": null,
+          "details": "Remote",
+          "posted_on": "2026-12-09",
+          "posted_short": "Dec 9",
+          "url": "https://tivrin.com/jobs/finance-director-capslock-59-001-remote-1279225"
+        },
+        {
+          "job_id": 994343,
+          "employer": "The Cigna Group",
+          "title": "Accounting Associate Analyst (Nas Neuron UAE National)",
+          "country": "AE",
+          "location": "Dubai, UAE",
           "work_mode": "On-site",
           "remote_scope": "onsite",
           "visa_sponsored": true,
@@ -621,7 +741,52 @@
           "details": "Visa",
           "posted_on": "2026-12-09",
           "posted_short": "Dec 9",
-          "url": "https://tivrin.com/jobs/risk-lead-bechtel-corporation-riyadh-w9-1041307"
+          "url": "https://tivrin.com/jobs/accounting-associate-analyst-nas-neuron-uae-national-the-cigna-group-dubai-994343"
+        },
+        {
+          "job_id": 987942,
+          "employer": "IN1 Cigna Health Solutions",
+          "title": "Accounting Associate Analyst (Nas Neuron UAE National)",
+          "country": "AE",
+          "location": "Dubai, UAE",
+          "work_mode": "On-site",
+          "remote_scope": "onsite",
+          "visa_sponsored": true,
+          "pay": null,
+          "details": "Visa",
+          "posted_on": "2026-12-09",
+          "posted_short": "Dec 9",
+          "url": "https://tivrin.com/jobs/accounting-associate-analyst-nas-neuron-uae-national-in1-cigna-health-solutions-dubai-987942"
+        },
+        {
+          "job_id": 1646347,
+          "employer": "ACOUP",
+          "title": "Accountant – Outsourced Accounting & Bookkeeping",
+          "country": "AE",
+          "location": "Dubai, UAE",
+          "work_mode": "On-site",
+          "remote_scope": "onsite",
+          "visa_sponsored": true,
+          "pay": null,
+          "details": "Visa",
+          "posted_on": "2026-12-09",
+          "posted_short": "Dec 9",
+          "url": "https://tivrin.com/jobs/accountant-outsourced-accounting-and-bookkeeping-acoup-dubai-w9-630978"
+        },
+        {
+          "job_id": 1646367,
+          "employer": "Conares",
+          "title": "Cost Accountant",
+          "country": "AE",
+          "location": "Dubai, UAE",
+          "work_mode": "On-site",
+          "remote_scope": "onsite",
+          "visa_sponsored": true,
+          "pay": null,
+          "details": "Visa",
+          "posted_on": "2026-12-09",
+          "posted_short": "Dec 9",
+          "url": "https://tivrin.com/jobs/cost-accountant-conares-dubai-w4-1010899"
         },
         {
           "job_id": 1646987,
@@ -639,199 +804,34 @@
           "url": "https://tivrin.com/jobs/associate-consultant-launch-program-2027-saudi-arabia-mastercard-riyadh-w8-1437654"
         },
         {
-          "job_id": 1643206,
-          "employer": "Egud",
-          "title": "Specialist, Divisional Credit",
-          "country": "US",
-          "location": "Memphis, USA",
+          "job_id": 1647013,
+          "employer": "alfanar",
+          "title": "NET Technical Consultant",
+          "country": "SA",
+          "location": "Riyadh, KSA",
           "work_mode": "On-site",
           "remote_scope": "onsite",
-          "visa_sponsored": false,
+          "visa_sponsored": true,
           "pay": null,
-          "details": "Direct portal",
-          "posted_on": "2026-12-13",
-          "posted_short": "Dec 13",
-          "url": "https://tivrin.com/jobs/specialist-divisional-credit-egud-memphis-1643206"
+          "details": "Visa",
+          "posted_on": "2026-12-09",
+          "posted_short": "Dec 9",
+          "url": "https://tivrin.com/jobs/net-technical-consultant-alfanar-riyadh-w1-1023342"
         },
         {
-          "job_id": 1650656,
-          "employer": "careers.blackrock.com",
-          "title": "Treasury – Liquidity Management, Associate",
-          "country": "US",
-          "location": "Dallas, USA",
-          "work_mode": "Hybrid",
-          "remote_scope": "hybrid",
-          "visa_sponsored": false,
-          "pay": null,
-          "details": "Hybrid",
-          "posted_on": "2026-12-13",
-          "posted_short": "Dec 13",
-          "url": "https://tivrin.com/jobs/treasury-liquidity-management-associate-careers-blackrock-com-dallas-w11-1464401"
-        },
-        {
-          "job_id": 1650658,
-          "employer": "careers.blackrock.com",
-          "title": "Director, Estate & Wealth Consultant – UHNW",
-          "country": "US",
-          "location": "New York, USA",
-          "work_mode": "Hybrid",
-          "remote_scope": "hybrid",
-          "visa_sponsored": false,
-          "pay": null,
-          "details": "Hybrid",
-          "posted_on": "2026-12-13",
-          "posted_short": "Dec 13",
-          "url": "https://tivrin.com/jobs/director-estate-and-wealth-consultant-uhnw-careers-blackrock-com-new-york-w11-1464399"
-        },
-        {
-          "job_id": 1650660,
-          "employer": "careers.blackrock.com",
-          "title": "Vice President, Private Credit Middle Office, PFS - New York",
-          "country": "US",
-          "location": "New York, USA",
-          "work_mode": "Hybrid",
-          "remote_scope": "hybrid",
-          "visa_sponsored": false,
-          "pay": null,
-          "details": "Hybrid",
-          "posted_on": "2026-12-13",
-          "posted_short": "Dec 13",
-          "url": "https://tivrin.com/jobs/vice-president-private-credit-middle-office-pfs-new-york-careers-blackrock-com-new-york-w11-1464391"
-        },
-        {
-          "job_id": 1636890,
-          "employer": "Charles Schwab",
-          "title": "VP; Financial Consultant - Virgina Beach, VA",
-          "country": "US",
-          "location": "Virginia Beach, USA",
+          "job_id": 1647052,
+          "employer": "Keystone AI",
+          "title": "Senior Director - Transport Strategy",
+          "country": "SA",
+          "location": "Riyadh, KSA",
           "work_mode": "On-site",
           "remote_scope": "onsite",
-          "visa_sponsored": false,
+          "visa_sponsored": true,
           "pay": null,
-          "details": "Direct portal",
-          "posted_on": "2026-12-13",
-          "posted_short": "Dec 13",
-          "url": "https://tivrin.com/jobs/vp-financial-consultant-virgina-beach-va-charles-schwab-india-1636890"
-        },
-        {
-          "job_id": 1650800,
-          "employer": "Talentsearchpro",
-          "title": "Mid-Level Corporate/M&A Associate or Jr. Partner [CA, NY]",
-          "country": "US",
-          "location": "New York, Los Angeles, USA",
-          "work_mode": "Hybrid",
-          "remote_scope": "hybrid",
-          "visa_sponsored": false,
-          "pay": null,
-          "details": "Hybrid",
-          "posted_on": "2026-12-13",
-          "posted_short": "Dec 13",
-          "url": "https://tivrin.com/jobs/mid-level-corporate-manda-associate-or-jr-partner-ca-ny-talentsearchpro-new-york-w2-1528432"
-        },
-        {
-          "job_id": 1650929,
-          "employer": "Rent-A-Center",
-          "title": "Assistant Manager - Credit",
-          "country": "US",
-          "location": "Winter Garden, USA",
-          "work_mode": "On-site",
-          "remote_scope": "onsite",
-          "visa_sponsored": false,
-          "pay": null,
-          "details": "Direct portal",
-          "posted_on": "2026-12-13",
-          "posted_short": "Dec 13",
-          "url": "https://tivrin.com/jobs/assistant-manager-credit-rent-a-center-winter-garden-w3-2326735"
-        },
-        {
-          "job_id": 1650933,
-          "employer": "Rent-A-Center",
-          "title": "Bilingual Assistant Manager - Credit",
-          "country": "US",
-          "location": "Orlando, USA",
-          "work_mode": "On-site",
-          "remote_scope": "onsite",
-          "visa_sponsored": false,
-          "pay": null,
-          "details": "Direct portal",
-          "posted_on": "2026-12-13",
-          "posted_short": "Dec 13",
-          "url": "https://tivrin.com/jobs/bilingual-assistant-manager-credit-rent-a-center-orlando-w3-2326731"
-        },
-        {
-          "job_id": 1651062,
-          "employer": "University of Pennsylvania",
-          "title": "Administrator, Treasury Services",
-          "country": "US",
-          "location": "Philadelphia, USA",
-          "work_mode": "On-site",
-          "remote_scope": "onsite",
-          "visa_sponsored": false,
-          "pay": null,
-          "details": "Direct portal",
-          "posted_on": "2026-12-13",
-          "posted_short": "Dec 13",
-          "url": "https://tivrin.com/jobs/administrator-treasury-services-university-of-pennsylvania-philadelphia-w9-1436861"
-        },
-        {
-          "job_id": 1652218,
-          "employer": "DPDgroup",
-          "title": "Depot Finance Administrator",
-          "country": "GB",
-          "location": "Goole, UK",
-          "work_mode": "On-site",
-          "remote_scope": "onsite",
-          "visa_sponsored": false,
-          "pay": null,
-          "details": "Direct portal",
-          "posted_on": "2026-12-13",
-          "posted_short": "Dec 13",
-          "url": "https://tivrin.com/jobs/depot-finance-administrator-dpdgroup-goole-w6-1629594"
-        },
-        {
-          "job_id": 1652224,
-          "employer": "Appcast Enterprise",
-          "title": "Assistant Financial Accountant",
-          "country": "GB",
-          "location": "Liverpool, UK",
-          "work_mode": "Hybrid",
-          "remote_scope": "hybrid",
-          "visa_sponsored": false,
-          "pay": null,
-          "details": "Hybrid",
-          "posted_on": "2026-12-13",
-          "posted_short": "Dec 13",
-          "url": "https://tivrin.com/jobs/assistant-financial-accountant-appcast-enterprise-liverpool-w6-1629418"
-        },
-        {
-          "job_id": 1652301,
-          "employer": "Deloitte",
-          "title": "Manager, Audit and Assurance, Change and Adoption Communications",
-          "country": "GB",
-          "location": "Glasgow, UK",
-          "work_mode": "Hybrid",
-          "remote_scope": "hybrid",
-          "visa_sponsored": false,
-          "pay": null,
-          "details": "Hybrid",
-          "posted_on": "2026-12-13",
-          "posted_short": "Dec 13",
-          "url": "https://tivrin.com/jobs/manager-audit-and-assurance-change-and-adoption-communications-deloitte-glasgow-w11-1438945"
-        },
-        {
-          "job_id": 1652380,
-          "employer": "National Highways",
-          "title": "Senior ICM Modeller - Flood Risk",
-          "country": "GB",
-          "location": "Epsom, UK",
-          "work_mode": "On-site",
-          "remote_scope": "onsite",
-          "visa_sponsored": false,
-          "pay": null,
-          "details": "Direct portal",
-          "posted_on": "2026-12-13",
-          "posted_short": "Dec 13",
-          "url": "https://tivrin.com/jobs/senior-icm-modeller-flood-risk-national-highways-epsom-w0-2249119"
+          "details": "Visa",
+          "posted_on": "2026-12-09",
+          "posted_short": "Dec 9",
+          "url": "https://tivrin.com/jobs/senior-director-transport-strategy-keystone-ai-riyadh-w5-608220"
         }
       ]
     },
@@ -856,21 +856,6 @@
           "url": "https://tivrin.com/jobs/credit-officer-utkarsh-small-finance-bank-india-1642210"
         },
         {
-          "job_id": 899057,
-          "employer": "CreditAccess Grameen",
-          "title": "Credit Analyst",
-          "country": "IN",
-          "location": "Indore",
-          "work_mode": "On-site",
-          "remote_scope": null,
-          "visa_sponsored": false,
-          "pay": "₹2.5 L–₹3 L a year",
-          "details": "₹2.5 L–₹3 L a year",
-          "posted_on": "2026-12-09",
-          "posted_short": "Dec 9",
-          "url": "https://tivrin.com/jobs/credit-analyst-creditaccess-grameen-indore-899057"
-        },
-        {
           "job_id": 1605433,
           "employer": "Solen Software Group",
           "title": "Director of FP&A",
@@ -884,21 +869,6 @@
           "posted_on": "2026-12-10",
           "posted_short": "Dec 10",
           "url": "https://tivrin.com/jobs/director-of-fpanda-solen-software-group-kolkata-1605433"
-        },
-        {
-          "job_id": 1633219,
-          "employer": "Zimmer Biomet",
-          "title": "Treasury Analyst",
-          "country": "IN",
-          "location": "Remote",
-          "work_mode": "Remote",
-          "remote_scope": null,
-          "visa_sponsored": false,
-          "pay": null,
-          "details": "Remote",
-          "posted_on": "2026-12-10",
-          "posted_short": "Dec 10",
-          "url": "https://tivrin.com/jobs/treasury-analyst-zimmer-biomet-hyderabad-1633219"
         },
         {
           "job_id": 1631147,
@@ -989,21 +959,6 @@
           "posted_on": "2026-12-12",
           "posted_short": "Dec 12",
           "url": "https://tivrin.com/jobs/engineering-team-lead-treasury-emea-deel-india-1640066"
-        },
-        {
-          "job_id": 1611936,
-          "employer": "Deloitte India",
-          "title": "T&T - ET&P - Consultant - SAP FICO - Gurugram",
-          "country": "IN",
-          "location": "Gurugram",
-          "work_mode": "On-site",
-          "remote_scope": null,
-          "visa_sponsored": false,
-          "pay": null,
-          "details": "Direct portal",
-          "posted_on": "2026-12-11",
-          "posted_short": "Dec 11",
-          "url": "https://tivrin.com/jobs/tandt-etandp-consultant-sap-fico-gurugram-deloitte-india-gurugram-1611936"
         },
         {
           "job_id": 1555758,
@@ -1109,6 +1064,21 @@
           "posted_on": "2026-12-11",
           "posted_short": "Dec 11",
           "url": "https://tivrin.com/jobs/relationship-manager-business-banking-idfc-first-bank-gurugram-1579292"
+        },
+        {
+          "job_id": 1611936,
+          "employer": "Deloitte India",
+          "title": "T&T - ET&P - Consultant - SAP FICO - Gurugram",
+          "country": "IN",
+          "location": "Gurugram",
+          "work_mode": "On-site",
+          "remote_scope": null,
+          "visa_sponsored": false,
+          "pay": null,
+          "details": "Direct portal",
+          "posted_on": "2026-12-11",
+          "posted_short": "Dec 11",
+          "url": "https://tivrin.com/jobs/tandt-etandp-consultant-sap-fico-gurugram-deloitte-india-gurugram-1611936"
         },
         {
           "job_id": 1674535,
@@ -1321,21 +1291,6 @@
           "url": "https://tivrin.com/jobs/deputy-manager-treasury-meesho-bengaluru-1518783"
         },
         {
-          "job_id": 1611590,
-          "employer": "Deloitte India",
-          "title": "Senior Consultant | Business Finance | Ahmedabad | NAT:Clients",
-          "country": "IN",
-          "location": "Ahmedabad",
-          "work_mode": "On-site",
-          "remote_scope": null,
-          "visa_sponsored": false,
-          "pay": null,
-          "details": "Direct portal",
-          "posted_on": "2026-12-09",
-          "posted_short": "Dec 9",
-          "url": "https://tivrin.com/jobs/senior-consultant-business-finance-ahmedabad-nat-clients-deloitte-india-ahmedabad-1611590"
-        },
-        {
           "job_id": 1672834,
           "employer": "Bunge",
           "title": "Principal Consultant - ATR-FSCM",
@@ -1381,11 +1336,11 @@
           "url": "https://tivrin.com/jobs/internal-audit-analyst-iii-zoominfo-technologies-bengaluru-1668143"
         },
         {
-          "job_id": 1637440,
-          "employer": "Equitas Small Finance Bank",
-          "title": "Credit Officer",
+          "job_id": 1640025,
+          "employer": "Hcxs",
+          "title": "Senior Financial Systems Manager",
           "country": "IN",
-          "location": "Chennai",
+          "location": "Delhi",
           "work_mode": "On-site",
           "remote_scope": null,
           "visa_sponsored": false,
@@ -1393,7 +1348,7 @@
           "details": "Direct portal",
           "posted_on": "2026-12-10",
           "posted_short": "Dec 10",
-          "url": "https://tivrin.com/jobs/credit-officer-equitas-small-finance-bank-chennai-1637440"
+          "url": "https://tivrin.com/jobs/senior-financial-systems-manager-hcxs-delhi-1640025"
         },
         {
           "job_id": 1674610,
@@ -1441,6 +1396,36 @@
           "url": "https://tivrin.com/jobs/sr-financial-analyst-wabtec-gurugram-1638274"
         },
         {
+          "job_id": 1637617,
+          "employer": "Equitas Small Finance Bank",
+          "title": "Credit Officer",
+          "country": "IN",
+          "location": "Hassan, Shivamogga",
+          "work_mode": "On-site",
+          "remote_scope": null,
+          "visa_sponsored": false,
+          "pay": null,
+          "details": "Direct portal",
+          "posted_on": "2026-12-10",
+          "posted_short": "Dec 10",
+          "url": "https://tivrin.com/jobs/credit-officer-equitas-small-finance-bank-hassan-1637617"
+        },
+        {
+          "job_id": 1631601,
+          "employer": "MSCI",
+          "title": "Market Risk Specialist",
+          "country": "IN",
+          "location": "Mumbai",
+          "work_mode": "On-site",
+          "remote_scope": null,
+          "visa_sponsored": false,
+          "pay": null,
+          "details": "Direct portal",
+          "posted_on": "2026-12-10",
+          "posted_short": "Dec 10",
+          "url": "https://tivrin.com/jobs/market-risk-specialist-msci-mumbai-1631601"
+        },
+        {
           "job_id": 1122959,
           "employer": "Nscale",
           "title": "Director - FP&A",
@@ -1454,21 +1439,6 @@
           "posted_on": "2026-12-09",
           "posted_short": "Dec 9",
           "url": "https://tivrin.com/jobs/director-fpanda-nscale-amber-1122959"
-        },
-        {
-          "job_id": 1610984,
-          "employer": "Deloitte India",
-          "title": "Manager | Financial Due Diligence | Delhi | M&A Transaction Diligence,…",
-          "country": "IN",
-          "location": "Delhi",
-          "work_mode": "On-site",
-          "remote_scope": null,
-          "visa_sponsored": false,
-          "pay": null,
-          "details": "Direct portal",
-          "posted_on": "2026-12-08",
-          "posted_short": "Dec 8",
-          "url": "https://tivrin.com/jobs/manager-financial-due-diligence-delhi-manda-transaction-diligence-execution-and-reporting-deloitte-india-delhi-1610984"
         },
         {
           "job_id": 999184,
@@ -1499,6 +1469,21 @@
           "posted_on": "2026-12-09",
           "posted_short": "Dec 9",
           "url": "https://tivrin.com/jobs/consultant-business-valuation-kpmg-global-services-gurugram-979013"
+        },
+        {
+          "job_id": 1611590,
+          "employer": "Deloitte India",
+          "title": "Senior Consultant | Business Finance | Ahmedabad | NAT:Clients",
+          "country": "IN",
+          "location": "Ahmedabad",
+          "work_mode": "On-site",
+          "remote_scope": null,
+          "visa_sponsored": false,
+          "pay": null,
+          "details": "Direct portal",
+          "posted_on": "2026-12-09",
+          "posted_short": "Dec 9",
+          "url": "https://tivrin.com/jobs/senior-consultant-business-finance-ahmedabad-nat-clients-deloitte-india-ahmedabad-1611590"
         },
         {
           "job_id": 1598837,
@@ -1576,19 +1561,19 @@
           "url": "https://tivrin.com/jobs/treasury-hedge-accounting-analyst-barclays-noida-957250"
         },
         {
-          "job_id": 933944,
-          "employer": "Oracle",
-          "title": "Credit & Collections Analyst 2-Fin",
+          "job_id": 1610984,
+          "employer": "Deloitte India",
+          "title": "Manager | Financial Due Diligence | Delhi | M&A Transaction Diligence,…",
           "country": "IN",
-          "location": "Bengaluru",
+          "location": "Delhi",
           "work_mode": "On-site",
           "remote_scope": null,
           "visa_sponsored": false,
           "pay": null,
           "details": "Direct portal",
-          "posted_on": "2026-12-09",
-          "posted_short": "Dec 9",
-          "url": "https://tivrin.com/jobs/credit-and-collections-analyst-2-fin-oracle-bengaluru-933944"
+          "posted_on": "2026-12-08",
+          "posted_short": "Dec 8",
+          "url": "https://tivrin.com/jobs/manager-financial-due-diligence-delhi-manda-transaction-diligence-execution-and-reporting-deloitte-india-delhi-1610984"
         },
         {
           "job_id": 988571,
@@ -1664,13 +1649,28 @@
           "posted_on": "2026-12-08",
           "posted_short": "Dec 8",
           "url": "https://tivrin.com/jobs/alternative-product-management-investment-solutions-associate-wealth-management-morgan-stanley-mumbai-792001"
+        },
+        {
+          "job_id": 963946,
+          "employer": "Societe Generale",
+          "title": "Analyst -Trustee and Depository Services - Banking operations processing -…",
+          "country": "IN",
+          "location": "Chennai",
+          "work_mode": "On-site",
+          "remote_scope": null,
+          "visa_sponsored": false,
+          "pay": null,
+          "details": "Direct portal",
+          "posted_on": "2026-12-08",
+          "posted_short": "Dec 8",
+          "url": "https://tivrin.com/jobs/analyst-trustee-and-depository-services-societe-generale-chennai-963946"
         }
       ]
     },
     {
       "id": "fpa-business-finance",
       "title": "FP&A, Financial Planning & Business Finance",
-      "count": 50,
+      "count": 51,
       "jobs": [
         {
           "job_id": 1642624,
@@ -1731,6 +1731,21 @@
           "posted_on": "2026-12-10",
           "posted_short": "Dec 10",
           "url": "https://tivrin.com/jobs/finance-controller-constelli-hyderabad-1145439"
+        },
+        {
+          "job_id": 1633219,
+          "employer": "Zimmer Biomet",
+          "title": "Treasury Analyst",
+          "country": "IN",
+          "location": "Remote",
+          "work_mode": "Remote",
+          "remote_scope": null,
+          "visa_sponsored": false,
+          "pay": null,
+          "details": "Remote",
+          "posted_on": "2026-12-10",
+          "posted_short": "Dec 10",
+          "url": "https://tivrin.com/jobs/treasury-analyst-zimmer-biomet-hyderabad-1633219"
         },
         {
           "job_id": 1631141,
@@ -1898,21 +1913,6 @@
           "url": "https://tivrin.com/jobs/associate-manager-finance-r01574807-brillio-bengaluru-1520310"
         },
         {
-          "job_id": 1612415,
-          "employer": "Deloitte India",
-          "title": "Assistant Manager| Finance Operate including Financial Accounting (Procure…",
-          "country": "IN",
-          "location": "Mumbai",
-          "work_mode": "On-site",
-          "remote_scope": null,
-          "visa_sponsored": false,
-          "pay": null,
-          "details": "Direct portal",
-          "posted_on": "2026-12-11",
-          "posted_short": "Dec 11",
-          "url": "https://tivrin.com/jobs/assistant-manager-finance-operate-including-financial-accounting-procure-to-pay-order-to-cash-r-deloitte-india-mumbai-1612415"
-        },
-        {
           "job_id": 1579451,
           "employer": "IDFC FIRST Bank",
           "title": "Relationship Manager-First Wealth",
@@ -1986,21 +1986,6 @@
           "posted_on": "2026-12-11",
           "posted_short": "Dec 11",
           "url": "https://tivrin.com/jobs/financial-analyst-gfs-fpanda-amazon-bengaluru-1547934"
-        },
-        {
-          "job_id": 1612628,
-          "employer": "Cisco",
-          "title": "Finance Manager",
-          "country": "IN",
-          "location": "Bengaluru",
-          "work_mode": "On-site",
-          "remote_scope": null,
-          "visa_sponsored": false,
-          "pay": null,
-          "details": "Direct portal",
-          "posted_on": "2026-12-10",
-          "posted_short": "Dec 10",
-          "url": "https://tivrin.com/jobs/finance-manager-cisco-bengaluru-1612628"
         },
         {
           "job_id": 1670459,
@@ -2168,6 +2153,21 @@
           "url": "https://tivrin.com/jobs/assistant-manager-business-loans-underwriting-bajaj-finance-bidar-1555513"
         },
         {
+          "job_id": 1612415,
+          "employer": "Deloitte India",
+          "title": "Assistant Manager| Finance Operate including Financial Accounting (Procure…",
+          "country": "IN",
+          "location": "Mumbai",
+          "work_mode": "On-site",
+          "remote_scope": null,
+          "visa_sponsored": false,
+          "pay": null,
+          "details": "Direct portal",
+          "posted_on": "2026-12-11",
+          "posted_short": "Dec 11",
+          "url": "https://tivrin.com/jobs/assistant-manager-finance-operate-including-financial-accounting-procure-to-pay-order-to-cash-r-deloitte-india-mumbai-1612415"
+        },
+        {
           "job_id": 1673832,
           "employer": "Hyatt",
           "title": "Finance Manager",
@@ -2196,6 +2196,21 @@
           "posted_on": "2026-12-11",
           "posted_short": "Dec 11",
           "url": "https://tivrin.com/jobs/manager-finance-fortis-career-india-1671773"
+        },
+        {
+          "job_id": 1612628,
+          "employer": "Cisco",
+          "title": "Finance Manager",
+          "country": "IN",
+          "location": "Bengaluru",
+          "work_mode": "On-site",
+          "remote_scope": null,
+          "visa_sponsored": false,
+          "pay": null,
+          "details": "Direct portal",
+          "posted_on": "2026-12-10",
+          "posted_short": "Dec 10",
+          "url": "https://tivrin.com/jobs/finance-manager-cisco-bengaluru-1612628"
         },
         {
           "job_id": 1472452,
@@ -2393,9 +2408,9 @@
           "url": "https://tivrin.com/jobs/knowledge-analyst-finance-risk-and-restructuring-gurugram-marsh-mclennan-gurugram-1438025"
         },
         {
-          "job_id": 1631887,
-          "employer": "Oracle",
-          "title": "Specialist Financial Analyst",
+          "job_id": 1734747,
+          "employer": "Blackwhite",
+          "title": "Actuarial Specialist - P&C",
           "country": "IN",
           "location": "Bengaluru",
           "work_mode": "On-site",
@@ -2405,7 +2420,7 @@
           "details": "Direct portal",
           "posted_on": "2026-12-10",
           "posted_short": "Dec 10",
-          "url": "https://tivrin.com/jobs/specialist-financial-analyst-oracle-bengaluru-1631887"
+          "url": "https://tivrin.com/jobs/actuarial-specialist-pandc-blackwhite-bengaluru-1734747"
         },
         {
           "job_id": 1649229,
@@ -2427,7 +2442,7 @@
     {
       "id": "audit-assurance-accounting",
       "title": "Audit, Assurance, Accounting, CA, CPA & ACCA",
-      "count": 49,
+      "count": 47,
       "jobs": [
         {
           "job_id": 1642626,
@@ -2458,6 +2473,21 @@
           "posted_on": "2026-12-13",
           "posted_short": "Dec 13",
           "url": "https://tivrin.com/jobs/industrial-trainee-finance-and-accounts-godesi-mandi-bengaluru-1627497"
+        },
+        {
+          "job_id": 1734883,
+          "employer": "Nitika Pharmaceutical Specialities",
+          "title": "Assistant Manager (CA)",
+          "country": "IN",
+          "location": "Nagpur",
+          "work_mode": "On-site",
+          "remote_scope": null,
+          "visa_sponsored": false,
+          "pay": "₹30k–₹40k a month",
+          "details": "₹30k–₹40k a month",
+          "posted_on": "2026-12-12",
+          "posted_short": "Dec 12",
+          "url": "https://tivrin.com/jobs/assistant-manager-ca-nitika-pharmaceutical-specialities-nagpur-1734883"
         },
         {
           "job_id": 1642580,
@@ -2520,36 +2550,6 @@
           "url": "https://tivrin.com/jobs/senior-statutory-accountant-redwood-software-hyderabad-1667633"
         },
         {
-          "job_id": 1668557,
-          "employer": "FourKites",
-          "title": "Senior Executive - Accounts receivable",
-          "country": "IN",
-          "location": "Remote",
-          "work_mode": "Remote",
-          "remote_scope": null,
-          "visa_sponsored": false,
-          "pay": null,
-          "details": "Remote",
-          "posted_on": "2026-12-10",
-          "posted_short": "Dec 10",
-          "url": "https://tivrin.com/jobs/senior-executive-accounts-receivable-fourkites-chennai-1668557"
-        },
-        {
-          "job_id": 1489026,
-          "employer": "Worley",
-          "title": "Project Accountant",
-          "country": "IN",
-          "location": "Remote",
-          "work_mode": "Remote",
-          "remote_scope": null,
-          "visa_sponsored": false,
-          "pay": null,
-          "details": "Remote",
-          "posted_on": "2026-12-10",
-          "posted_short": "Dec 10",
-          "url": "https://tivrin.com/jobs/project-accountant-worley-navi-mumbai-1489026"
-        },
-        {
           "job_id": 1627567,
           "employer": "Sid's Farm",
           "title": "Executive - Costing-Dairy Industry",
@@ -2595,6 +2595,21 @@
           "url": "https://tivrin.com/jobs/assistant-manager-tax-data-mangement-and-innovation-the-walt-disney-company-mumbai-1637223"
         },
         {
+          "job_id": 1489026,
+          "employer": "Worley",
+          "title": "Project Accountant",
+          "country": "IN",
+          "location": "Remote",
+          "work_mode": "Remote",
+          "remote_scope": null,
+          "visa_sponsored": false,
+          "pay": null,
+          "details": "Remote",
+          "posted_on": "2026-12-10",
+          "posted_short": "Dec 10",
+          "url": "https://tivrin.com/jobs/project-accountant-worley-navi-mumbai-1489026"
+        },
+        {
           "job_id": 1584935,
           "employer": "Syner-G",
           "title": "Senior Accountant",
@@ -2623,21 +2638,6 @@
           "posted_on": "2026-12-12",
           "posted_short": "Dec 12",
           "url": "https://tivrin.com/jobs/teal-manager-accounting-titan-company-hosur-1628725"
-        },
-        {
-          "job_id": 1493241,
-          "employer": "The/Nudge Institute",
-          "title": "Senior Associate, Accounts and Payable, Finance",
-          "country": "IN",
-          "location": "Bengaluru",
-          "work_mode": "On-site",
-          "remote_scope": null,
-          "visa_sponsored": false,
-          "pay": null,
-          "details": "Direct portal",
-          "posted_on": "2026-12-12",
-          "posted_short": "Dec 12",
-          "url": "https://tivrin.com/jobs/senior-associate-accounts-and-payable-finance-the-nudge-institute-bengaluru-1493241"
         },
         {
           "job_id": 1641538,
@@ -2775,6 +2775,21 @@
           "url": "https://tivrin.com/jobs/accounts-receivable-lead-inst-sales-ne-dalmia-bharat-group-guwahati-1649737"
         },
         {
+          "job_id": 1640586,
+          "employer": "C3 India Delivery Centre",
+          "title": "Tax Processing Associate 1",
+          "country": "IN",
+          "location": "Hyderabad",
+          "work_mode": "On-site",
+          "remote_scope": null,
+          "visa_sponsored": false,
+          "pay": null,
+          "details": "Direct portal",
+          "posted_on": "2026-12-11",
+          "posted_short": "Dec 11",
+          "url": "https://tivrin.com/jobs/tax-processing-associate-1-c3-india-delivery-centre-hyderabad-1640586"
+        },
+        {
           "job_id": 1429936,
           "employer": "Marriott International",
           "title": "Clerk-Accounts Payable",
@@ -2818,6 +2833,21 @@
           "posted_on": "2026-12-11",
           "posted_short": "Dec 11",
           "url": "https://tivrin.com/jobs/team-leader-reconciliation-mashreq-careers-bengaluru-1639830"
+        },
+        {
+          "job_id": 1493241,
+          "employer": "The/Nudge Institute",
+          "title": "Senior Associate, Accounts and Payable, Finance",
+          "country": "IN",
+          "location": "Bengaluru",
+          "work_mode": "On-site",
+          "remote_scope": null,
+          "visa_sponsored": false,
+          "pay": null,
+          "details": "Direct portal",
+          "posted_on": "2026-12-12",
+          "posted_short": "Dec 12",
+          "url": "https://tivrin.com/jobs/senior-associate-accounts-and-payable-finance-the-nudge-institute-bengaluru-1493241"
         },
         {
           "job_id": 1671747,
@@ -2895,36 +2925,6 @@
           "url": "https://tivrin.com/jobs/associate-billing-accounts-receivable-and-collections-spaulding-ridge-jaipur-1650430"
         },
         {
-          "job_id": 1641707,
-          "employer": "Conduent",
-          "title": "Accounting Services Associate III",
-          "country": "IN",
-          "location": "Kochi",
-          "work_mode": "On-site",
-          "remote_scope": null,
-          "visa_sponsored": false,
-          "pay": null,
-          "details": "Direct portal",
-          "posted_on": "2026-12-11",
-          "posted_short": "Dec 11",
-          "url": "https://tivrin.com/jobs/accounting-services-associate-iii-conduent-kochi-1641707"
-        },
-        {
-          "job_id": 1641704,
-          "employer": "Conduent",
-          "title": "Accounting Services Associate II",
-          "country": "IN",
-          "location": "Kochi",
-          "work_mode": "On-site",
-          "remote_scope": null,
-          "visa_sponsored": false,
-          "pay": null,
-          "details": "Direct portal",
-          "posted_on": "2026-12-11",
-          "posted_short": "Dec 11",
-          "url": "https://tivrin.com/jobs/accounting-services-associate-ii-conduent-kochi-1641704"
-        },
-        {
           "job_id": 1640587,
           "employer": "C3 India Delivery Centre",
           "title": "Large Bank and Internal Audit Manager",
@@ -2983,21 +2983,6 @@
           "posted_on": "2026-12-10",
           "posted_short": "Dec 10",
           "url": "https://tivrin.com/jobs/financial-analyst-cost-accounting-hp-bengaluru-1532760"
-        },
-        {
-          "job_id": 1648571,
-          "employer": "Warner Bros. Discovery",
-          "title": "Senior Associate, Accounting",
-          "country": "IN",
-          "location": "Hyderabad",
-          "work_mode": "On-site",
-          "remote_scope": null,
-          "visa_sponsored": false,
-          "pay": null,
-          "details": "Direct portal",
-          "posted_on": "2026-12-10",
-          "posted_short": "Dec 10",
-          "url": "https://tivrin.com/jobs/senior-associate-accounting-warner-bros-discovery-hyderabad-1648571"
         },
         {
           "job_id": 1472381,
@@ -3075,6 +3060,21 @@
           "url": "https://tivrin.com/jobs/branch-internal-auditor-muthoot-fincorp-visakhapatnam-1439243"
         },
         {
+          "job_id": 1640008,
+          "employer": "Newmark",
+          "title": "Indirect Tax Manager",
+          "country": "IN",
+          "location": "Hyderabad",
+          "work_mode": "On-site",
+          "remote_scope": null,
+          "visa_sponsored": false,
+          "pay": null,
+          "details": "Direct portal",
+          "posted_on": "2026-12-09",
+          "posted_short": "Dec 9",
+          "url": "https://tivrin.com/jobs/indirect-tax-manager-newmark-hyderabad-1640008"
+        },
+        {
           "job_id": 978513,
           "employer": "Amdocs",
           "title": "Accounting Expert",
@@ -3148,29 +3148,44 @@
           "posted_on": "2026-12-08",
           "posted_short": "Dec 8",
           "url": "https://tivrin.com/jobs/global-information-tax-reporting-manager-pricewaterhousecoopers-service-delivery-center-bangalore-kolkata-795717"
-        },
-        {
-          "job_id": 974973,
-          "employer": "Avalara",
-          "title": "Revenue Accountant - India",
-          "country": "IN",
-          "location": "Pune",
-          "work_mode": "On-site",
-          "remote_scope": null,
-          "visa_sponsored": false,
-          "pay": null,
-          "details": "Direct portal",
-          "posted_on": "2026-12-08",
-          "posted_short": "Dec 8",
-          "url": "https://tivrin.com/jobs/revenue-accountant-india-avalara-pune-974973"
         }
       ]
     },
     {
       "id": "management-consulting-strategy",
       "title": "Management Consulting, Strategy & Advisory",
-      "count": 54,
+      "count": 55,
       "jobs": [
+        {
+          "job_id": 1733368,
+          "employer": "StayVista",
+          "title": "Specialist - Operations & Strategy",
+          "country": "IN",
+          "location": "Mumbai",
+          "work_mode": "On-site",
+          "remote_scope": null,
+          "visa_sponsored": false,
+          "pay": "₹40k–₹41k a month",
+          "details": "₹40k–₹41k a month",
+          "posted_on": "2026-12-11",
+          "posted_short": "Dec 11",
+          "url": "https://tivrin.com/jobs/specialist-operations-and-strategy-stayvista-mumbai-1733368"
+        },
+        {
+          "job_id": 1640438,
+          "employer": "Eifn",
+          "title": "Principal Consultant",
+          "country": "IN",
+          "location": "Remote",
+          "work_mode": "Remote",
+          "remote_scope": null,
+          "visa_sponsored": false,
+          "pay": null,
+          "details": "Remote",
+          "posted_on": "2026-12-11",
+          "posted_short": "Dec 11",
+          "url": "https://tivrin.com/jobs/principal-consultant-eifn-hyderabad-1640438"
+        },
         {
           "job_id": 1502150,
           "employer": "Veeva Systems",
@@ -3337,51 +3352,6 @@
           "url": "https://tivrin.com/jobs/consultant-endocrinology-fortis-career-chennai-1671763"
         },
         {
-          "job_id": 1489674,
-          "employer": "Arcadis",
-          "title": "Senior Consultant: Hydrogeological Modeller",
-          "country": "IN",
-          "location": "Mumbai, Noida, Bengaluru",
-          "work_mode": "On-site",
-          "remote_scope": null,
-          "visa_sponsored": false,
-          "pay": null,
-          "details": "Direct portal",
-          "posted_on": "2026-12-12",
-          "posted_short": "Dec 12",
-          "url": "https://tivrin.com/jobs/senior-consultant-hydrogeological-modeller-arcadis-mumbai-1489674"
-        },
-        {
-          "job_id": 1612607,
-          "employer": "Cisco",
-          "title": "Consulting Engineer - Security",
-          "country": "IN",
-          "location": "Bengaluru, Gurugram, Pune",
-          "work_mode": "On-site",
-          "remote_scope": null,
-          "visa_sponsored": false,
-          "pay": null,
-          "details": "Direct portal",
-          "posted_on": "2026-12-11",
-          "posted_short": "Dec 11",
-          "url": "https://tivrin.com/jobs/consulting-engineer-security-cisco-bengaluru-1612607"
-        },
-        {
-          "job_id": 1612605,
-          "employer": "Cisco",
-          "title": "Consulting Engineer - SD-WAN",
-          "country": "IN",
-          "location": "Bengaluru, Gurugram, Pune",
-          "work_mode": "On-site",
-          "remote_scope": null,
-          "visa_sponsored": false,
-          "pay": null,
-          "details": "Direct portal",
-          "posted_on": "2026-12-11",
-          "posted_short": "Dec 11",
-          "url": "https://tivrin.com/jobs/consulting-engineer-sd-wan-cisco-bengaluru-1612605"
-        },
-        {
           "job_id": 1649738,
           "employer": "Dalmia Bharat Group",
           "title": "Business Strategy & Excellence Head",
@@ -3487,36 +3457,6 @@
           "url": "https://tivrin.com/jobs/senior-consultant-atos-eviden-navi-mumbai-1548490"
         },
         {
-          "job_id": 1488881,
-          "employer": "Worley",
-          "title": "Senior Technical Consultant, Power & New Energy",
-          "country": "IN",
-          "location": "Navi Mumbai, India",
-          "work_mode": "On-site",
-          "remote_scope": null,
-          "visa_sponsored": false,
-          "pay": null,
-          "details": "Direct portal",
-          "posted_on": "2026-12-11",
-          "posted_short": "Dec 11",
-          "url": "https://tivrin.com/jobs/senior-technical-consultant-power-and-new-energy-worley-navi-mumbai-1488881"
-        },
-        {
-          "job_id": 1616022,
-          "employer": "Narayana Health",
-          "title": "Associate Consultant",
-          "country": "IN",
-          "location": "Ahmedabad",
-          "work_mode": "On-site",
-          "remote_scope": null,
-          "visa_sponsored": false,
-          "pay": null,
-          "details": "Direct portal",
-          "posted_on": "2026-12-11",
-          "posted_short": "Dec 11",
-          "url": "https://tivrin.com/jobs/associate-consultant-narayana-health-ahmedabad-1616022"
-        },
-        {
           "job_id": 1634056,
           "employer": "Stratjuris Law Partners",
           "title": "Managing Associate – Contracts, Corporate & Advisory",
@@ -3530,6 +3470,51 @@
           "posted_on": "2026-12-11",
           "posted_short": "Dec 11",
           "url": "https://tivrin.com/jobs/managing-associate-contracts-corporate-and-advisory-stratjuris-law-partners-pune-1634056"
+        },
+        {
+          "job_id": 1489674,
+          "employer": "Arcadis",
+          "title": "Senior Consultant: Hydrogeological Modeller",
+          "country": "IN",
+          "location": "Mumbai, Noida, Bengaluru",
+          "work_mode": "On-site",
+          "remote_scope": null,
+          "visa_sponsored": false,
+          "pay": null,
+          "details": "Direct portal",
+          "posted_on": "2026-12-12",
+          "posted_short": "Dec 12",
+          "url": "https://tivrin.com/jobs/senior-consultant-hydrogeological-modeller-arcadis-mumbai-1489674"
+        },
+        {
+          "job_id": 1612607,
+          "employer": "Cisco",
+          "title": "Consulting Engineer - Security",
+          "country": "IN",
+          "location": "Bengaluru, Gurugram, Pune",
+          "work_mode": "On-site",
+          "remote_scope": null,
+          "visa_sponsored": false,
+          "pay": null,
+          "details": "Direct portal",
+          "posted_on": "2026-12-11",
+          "posted_short": "Dec 11",
+          "url": "https://tivrin.com/jobs/consulting-engineer-security-cisco-bengaluru-1612607"
+        },
+        {
+          "job_id": 1612605,
+          "employer": "Cisco",
+          "title": "Consulting Engineer - SD-WAN",
+          "country": "IN",
+          "location": "Bengaluru, Gurugram, Pune",
+          "work_mode": "On-site",
+          "remote_scope": null,
+          "visa_sponsored": false,
+          "pay": null,
+          "details": "Direct portal",
+          "posted_on": "2026-12-11",
+          "posted_short": "Dec 11",
+          "url": "https://tivrin.com/jobs/consulting-engineer-sd-wan-cisco-bengaluru-1612605"
         },
         {
           "job_id": 1677335,
@@ -3592,34 +3577,34 @@
           "url": "https://tivrin.com/jobs/growth-strategy-leader-lifecycle-subscription-and-consumption-everpure-amber-1647613"
         },
         {
-          "job_id": 1490408,
-          "employer": "Reliance Industries",
-          "title": "Lead - Strategy & Research Defence",
+          "job_id": 1488881,
+          "employer": "Worley",
+          "title": "Senior Technical Consultant, Power & New Energy",
           "country": "IN",
-          "location": "Mumbai",
+          "location": "Navi Mumbai, India",
           "work_mode": "On-site",
           "remote_scope": null,
           "visa_sponsored": false,
           "pay": null,
           "details": "Direct portal",
-          "posted_on": "2026-12-10",
-          "posted_short": "Dec 10",
-          "url": "https://tivrin.com/jobs/lead-strategy-and-research-defence-reliance-industries-mumbai-1490408"
+          "posted_on": "2026-12-11",
+          "posted_short": "Dec 11",
+          "url": "https://tivrin.com/jobs/senior-technical-consultant-power-and-new-energy-worley-navi-mumbai-1488881"
         },
         {
-          "job_id": 1608350,
-          "employer": "Yash Technologies",
-          "title": "Sr. Consultant - Kinaxis Job",
+          "job_id": 1616022,
+          "employer": "Narayana Health",
+          "title": "Associate Consultant",
           "country": "IN",
-          "location": "Pune",
+          "location": "Ahmedabad",
           "work_mode": "On-site",
           "remote_scope": null,
           "visa_sponsored": false,
           "pay": null,
           "details": "Direct portal",
-          "posted_on": "2026-12-10",
-          "posted_short": "Dec 10",
-          "url": "https://tivrin.com/jobs/sr-consultant-kinaxis-job-yash-technologies-pune-1608350"
+          "posted_on": "2026-12-11",
+          "posted_short": "Dec 11",
+          "url": "https://tivrin.com/jobs/associate-consultant-narayana-health-ahmedabad-1616022"
         },
         {
           "job_id": 1671783,
@@ -3650,6 +3635,21 @@
           "posted_on": "2026-12-10",
           "posted_short": "Dec 10",
           "url": "https://tivrin.com/jobs/ams-hcm-otl-functional-consultant-apps-associates-careers-hyderabad-1632738"
+        },
+        {
+          "job_id": 1490408,
+          "employer": "Reliance Industries",
+          "title": "Lead - Strategy & Research Defence",
+          "country": "IN",
+          "location": "Mumbai",
+          "work_mode": "On-site",
+          "remote_scope": null,
+          "visa_sponsored": false,
+          "pay": null,
+          "details": "Direct portal",
+          "posted_on": "2026-12-10",
+          "posted_short": "Dec 10",
+          "url": "https://tivrin.com/jobs/lead-strategy-and-research-defence-reliance-industries-mumbai-1490408"
         },
         {
           "job_id": 1598848,
@@ -3697,21 +3697,6 @@
           "url": "https://tivrin.com/jobs/market-director-of-revenue-strategy-marriott-international-chennai-1430131"
         },
         {
-          "job_id": 813548,
-          "employer": "Accenture",
-          "title": "S&C GN - Tech Strategy & Transformation - FDE- Security Architecture -…",
-          "country": "IN",
-          "location": "Gurugram",
-          "work_mode": "On-site",
-          "remote_scope": null,
-          "visa_sponsored": false,
-          "pay": null,
-          "details": "Direct portal",
-          "posted_on": "2026-12-09",
-          "posted_short": "Dec 9",
-          "url": "https://tivrin.com/jobs/sandc-gn-tech-strategy-and-transformation-fde-security-architecture-consultant-accenture-gurugram-813548"
-        },
-        {
           "job_id": 898820,
           "employer": "Jones Lang LaSalle Building Operations",
           "title": "Assistant Manager, Office Leasing Advisory",
@@ -3725,36 +3710,6 @@
           "posted_on": "2026-12-09",
           "posted_short": "Dec 9",
           "url": "https://tivrin.com/jobs/assistant-manager-office-leasing-advisory-jones-lang-lasalle-building-operations-gurugram-898820"
-        },
-        {
-          "job_id": 813626,
-          "employer": "Accenture",
-          "title": "I&P GN - I&E - Risk -Manager- Enterprise Advisory- EA",
-          "country": "IN",
-          "location": "Bengaluru",
-          "work_mode": "On-site",
-          "remote_scope": null,
-          "visa_sponsored": false,
-          "pay": null,
-          "details": "Direct portal",
-          "posted_on": "2026-12-09",
-          "posted_short": "Dec 9",
-          "url": "https://tivrin.com/jobs/iandp-gn-iande-risk-manager-enterprise-advisory-ea-accenture-bengaluru-813626"
-        },
-        {
-          "job_id": 813624,
-          "employer": "Accenture",
-          "title": "I&P GN - I&E - Risk -Consultant- Enterprise Advisory- EA",
-          "country": "IN",
-          "location": "Bengaluru",
-          "work_mode": "On-site",
-          "remote_scope": null,
-          "visa_sponsored": false,
-          "pay": null,
-          "details": "Direct portal",
-          "posted_on": "2026-12-09",
-          "posted_short": "Dec 9",
-          "url": "https://tivrin.com/jobs/iandp-gn-iande-risk-consultant-enterprise-advisory-ea-accenture-bengaluru-813624"
         },
         {
           "job_id": 1581196,
@@ -3800,6 +3755,21 @@
           "posted_on": "2026-12-09",
           "posted_short": "Dec 9",
           "url": "https://tivrin.com/jobs/management-consulting-associate-2027-pricewaterhousecoopers-services-bengaluru-830958"
+        },
+        {
+          "job_id": 813548,
+          "employer": "Accenture",
+          "title": "S&C GN - Tech Strategy & Transformation - FDE- Security Architecture -…",
+          "country": "IN",
+          "location": "Gurugram",
+          "work_mode": "On-site",
+          "remote_scope": null,
+          "visa_sponsored": false,
+          "pay": null,
+          "details": "Direct portal",
+          "posted_on": "2026-12-09",
+          "posted_short": "Dec 9",
+          "url": "https://tivrin.com/jobs/sandc-gn-tech-strategy-and-transformation-fde-security-architecture-consultant-accenture-gurugram-813548"
         },
         {
           "job_id": 1009820,
@@ -3862,6 +3832,36 @@
           "url": "https://tivrin.com/jobs/manager-data-strategy-and-governance-novartis-acc-hyderabad-1431526"
         },
         {
+          "job_id": 813626,
+          "employer": "Accenture",
+          "title": "I&P GN - I&E - Risk -Manager- Enterprise Advisory- EA",
+          "country": "IN",
+          "location": "Bengaluru",
+          "work_mode": "On-site",
+          "remote_scope": null,
+          "visa_sponsored": false,
+          "pay": null,
+          "details": "Direct portal",
+          "posted_on": "2026-12-09",
+          "posted_short": "Dec 9",
+          "url": "https://tivrin.com/jobs/iandp-gn-iande-risk-manager-enterprise-advisory-ea-accenture-bengaluru-813626"
+        },
+        {
+          "job_id": 813624,
+          "employer": "Accenture",
+          "title": "I&P GN - I&E - Risk -Consultant- Enterprise Advisory- EA",
+          "country": "IN",
+          "location": "Bengaluru",
+          "work_mode": "On-site",
+          "remote_scope": null,
+          "visa_sponsored": false,
+          "pay": null,
+          "details": "Direct portal",
+          "posted_on": "2026-12-09",
+          "posted_short": "Dec 9",
+          "url": "https://tivrin.com/jobs/iandp-gn-iande-risk-consultant-enterprise-advisory-ea-accenture-bengaluru-813624"
+        },
+        {
           "job_id": 923335,
           "employer": "Freshworks",
           "title": "Advisory Account Manager",
@@ -3875,21 +3875,6 @@
           "posted_on": "2026-12-08",
           "posted_short": "Dec 8",
           "url": "https://tivrin.com/jobs/advisory-account-manager-freshworks-bengaluru-923335"
-        },
-        {
-          "job_id": 782503,
-          "employer": "Workday",
-          "title": "Senior Engagement Manager (Deployment Success Manager) - Workday Advisory…",
-          "country": "IN",
-          "location": "Pune",
-          "work_mode": "On-site",
-          "remote_scope": null,
-          "visa_sponsored": false,
-          "pay": null,
-          "details": "Direct portal",
-          "posted_on": "2026-12-08",
-          "posted_short": "Dec 8",
-          "url": "https://tivrin.com/jobs/senior-engagement-manager-deployment-success-manager-workday-advisory-services-workday-pune-782503"
         },
         {
           "job_id": 1608627,
@@ -3935,6 +3920,21 @@
           "posted_on": "2026-12-08",
           "posted_short": "Dec 8",
           "url": "https://tivrin.com/jobs/senior-consultant-apps-associates-careers-hyderabad-851271"
+        },
+        {
+          "job_id": 782503,
+          "employer": "Workday",
+          "title": "Senior Engagement Manager (Deployment Success Manager) - Workday Advisory…",
+          "country": "IN",
+          "location": "Pune",
+          "work_mode": "On-site",
+          "remote_scope": null,
+          "visa_sponsored": false,
+          "pay": null,
+          "details": "Direct portal",
+          "posted_on": "2026-12-08",
+          "posted_short": "Dec 8",
+          "url": "https://tivrin.com/jobs/senior-engagement-manager-deployment-success-manager-workday-advisory-services-workday-pune-782503"
         },
         {
           "job_id": 781474,
